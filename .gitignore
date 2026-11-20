@@ -1,0 +1,9 @@
+raw_wav/
+*.wav
+__pycache__/
+check_dataset.py
+metadata_skeleton.csv
+ban_giao_BTL.md
+dataset_wav/
+query_wav/
+*.docx

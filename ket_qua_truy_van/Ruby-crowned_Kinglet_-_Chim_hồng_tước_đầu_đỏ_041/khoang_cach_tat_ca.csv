@@ -1,0 +1,528 @@
+﻿hang,file_id,ten_file,duong_dan,loai,khoang_cach,do_tuong_dong
+1,412,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 046.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 046.wav,Ruby-crowned Kinglet,3.66679,0.21428
+2,410,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 044.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 044.wav,Ruby-crowned Kinglet,3.85619,0.205923
+3,414,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 048.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 048.wav,Ruby-crowned Kinglet,4.43761,0.183904
+4,418,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 052.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 052.wav,Ruby-crowned Kinglet,4.49093,0.182119
+5,416,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 050.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 050.wav,Ruby-crowned Kinglet,4.62287,0.177845
+6,409,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 043.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 043.wav,Ruby-crowned Kinglet,4.6303,0.17761
+7,417,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 051.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 051.wav,Ruby-crowned Kinglet,5.15783,0.162395
+8,415,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 049.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 049.wav,Ruby-crowned Kinglet,5.16993,0.162076
+9,408,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 042.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 042.wav,Ruby-crowned Kinglet,5.19425,0.16144
+10,413,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 047.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 047.wav,Ruby-crowned Kinglet,5.435,0.1554
+11,436,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 070.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 070.wav,Ruby-crowned Kinglet,7.42096,0.118751
+12,437,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 071.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 071.wav,Ruby-crowned Kinglet,7.59666,0.116324
+13,411,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 045.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 045.wav,Ruby-crowned Kinglet,7.66856,0.115359
+14,306,Gray Catbird - Chim mèo xám 077.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 077.wav,Gray Catbird,7.8674,0.112773
+15,406,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 040.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 040.wav,Ruby-crowned Kinglet,7.95261,0.111699
+16,439,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 073.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 073.wav,Ruby-crowned Kinglet,8.01821,0.110887
+17,434,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 068.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 068.wav,Ruby-crowned Kinglet,8.01826,0.110886
+18,455,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 089.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 089.wav,Ruby-crowned Kinglet,8.05498,0.110436
+19,438,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 072.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 072.wav,Ruby-crowned Kinglet,8.10111,0.109877
+20,241,Gray Catbird - Chim mèo xám 012.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 012.wav,Gray Catbird,8.12261,0.109618
+21,290,Gray Catbird - Chim mèo xám 061.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 061.wav,Gray Catbird,8.28026,0.107756
+22,309,Gray Catbird - Chim mèo xám 080.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 080.wav,Gray Catbird,8.33883,0.10708
+23,326,House Finch - Chim sẻ mặt đỏ 017.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 017.wav,House Finch,8.36018,0.106836
+24,458,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 092.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 092.wav,Ruby-crowned Kinglet,8.38999,0.106496
+25,401,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 035.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 035.wav,Ruby-crowned Kinglet,8.4414,0.105917
+26,297,Gray Catbird - Chim mèo xám 068.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 068.wav,Gray Catbird,8.44187,0.105911
+27,382,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 016.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 016.wav,Ruby-crowned Kinglet,8.44866,0.105835
+28,456,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 090.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 090.wav,Ruby-crowned Kinglet,8.47095,0.105586
+29,405,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 039.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 039.wav,Ruby-crowned Kinglet,8.49219,0.10535
+30,379,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 013.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 013.wav,Ruby-crowned Kinglet,8.50666,0.105189
+31,296,Gray Catbird - Chim mèo xám 067.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 067.wav,Gray Catbird,8.58489,0.104331
+32,302,Gray Catbird - Chim mèo xám 073.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 073.wav,Gray Catbird,8.59296,0.104243
+33,307,Gray Catbird - Chim mèo xám 078.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 078.wav,Gray Catbird,8.62201,0.103928
+34,380,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 014.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 014.wav,Ruby-crowned Kinglet,8.62368,0.10391
+35,298,Gray Catbird - Chim mèo xám 069.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 069.wav,Gray Catbird,8.64249,0.103708
+36,451,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 085.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 085.wav,Ruby-crowned Kinglet,8.6551,0.103572
+37,267,Gray Catbird - Chim mèo xám 038.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 038.wav,Gray Catbird,8.6811,0.103294
+38,232,Gray Catbird - Chim mèo xám 003.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 003.wav,Gray Catbird,8.69028,0.103196
+39,377,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 011.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 011.wav,Ruby-crowned Kinglet,8.69103,0.103188
+40,389,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 023.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 023.wav,Ruby-crowned Kinglet,8.69867,0.103107
+41,268,Gray Catbird - Chim mèo xám 039.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 039.wav,Gray Catbird,8.72277,0.102851
+42,292,Gray Catbird - Chim mèo xám 063.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 063.wav,Gray Catbird,8.72361,0.102842
+43,266,Gray Catbird - Chim mèo xám 037.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 037.wav,Gray Catbird,8.73137,0.10276
+44,305,Gray Catbird - Chim mèo xám 076.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 076.wav,Gray Catbird,8.74221,0.102646
+45,265,Gray Catbird - Chim mèo xám 036.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 036.wav,Gray Catbird,8.75067,0.102557
+46,300,Gray Catbird - Chim mèo xám 071.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 071.wav,Gray Catbird,8.76067,0.102452
+47,425,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 059.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 059.wav,Ruby-crowned Kinglet,8.79188,0.102125
+48,454,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 088.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 088.wav,Ruby-crowned Kinglet,8.81501,0.101885
+49,301,Gray Catbird - Chim mèo xám 072.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 072.wav,Gray Catbird,8.8222,0.10181
+50,398,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 032.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 032.wav,Ruby-crowned Kinglet,8.94901,0.100513
+51,361,House Finch - Chim sẻ mặt đỏ 052.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 052.wav,House Finch,9.01729,0.0998274
+52,303,Gray Catbird - Chim mèo xám 074.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 074.wav,Gray Catbird,9.07275,0.0992777
+53,238,Gray Catbird - Chim mèo xám 009.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 009.wav,Gray Catbird,9.079,0.0992162
+54,457,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 091.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 091.wav,Ruby-crowned Kinglet,9.09639,0.0990453
+55,247,Gray Catbird - Chim mèo xám 018.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 018.wav,Gray Catbird,9.12375,0.0987776
+56,450,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 084.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 084.wav,Ruby-crowned Kinglet,9.13433,0.0986745
+57,442,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 076.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 076.wav,Ruby-crowned Kinglet,9.13659,0.0986526
+58,385,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 019.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 019.wav,Ruby-crowned Kinglet,9.13815,0.0986374
+59,453,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 087.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 087.wav,Ruby-crowned Kinglet,9.15543,0.0984695
+60,299,Gray Catbird - Chim mèo xám 070.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 070.wav,Gray Catbird,9.18046,0.0982274
+61,419,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 053.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 053.wav,Ruby-crowned Kinglet,9.22945,0.097757
+62,295,Gray Catbird - Chim mèo xám 066.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 066.wav,Gray Catbird,9.23693,0.0976855
+63,237,Gray Catbird - Chim mèo xám 008.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 008.wav,Gray Catbird,9.24632,0.097596
+64,248,Gray Catbird - Chim mèo xám 019.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 019.wav,Gray Catbird,9.25223,0.0975397
+65,391,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 025.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 025.wav,Ruby-crowned Kinglet,9.26219,0.0974451
+66,426,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 060.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 060.wav,Ruby-crowned Kinglet,9.26567,0.097412
+67,378,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 012.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 012.wav,Ruby-crowned Kinglet,9.32513,0.096851
+68,324,House Finch - Chim sẻ mặt đỏ 015.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 015.wav,House Finch,9.33257,0.0967813
+69,370,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 004.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 004.wav,Ruby-crowned Kinglet,9.35748,0.0965486
+70,325,House Finch - Chim sẻ mặt đỏ 016.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 016.wav,House Finch,9.36168,0.0965095
+71,435,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 069.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 069.wav,Ruby-crowned Kinglet,9.37479,0.0963875
+72,285,Gray Catbird - Chim mèo xám 056.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 056.wav,Gray Catbird,9.39219,0.0962262
+73,447,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 081.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 081.wav,Ruby-crowned Kinglet,9.39258,0.0962225
+74,291,Gray Catbird - Chim mèo xám 062.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 062.wav,Gray Catbird,9.43024,0.095875
+75,289,Gray Catbird - Chim mèo xám 060.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 060.wav,Gray Catbird,9.43992,0.0957861
+76,315,House Finch - Chim sẻ mặt đỏ 006.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 006.wav,House Finch,9.46592,0.0955482
+77,308,Gray Catbird - Chim mèo xám 079.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 079.wav,Gray Catbird,9.46596,0.0955479
+78,429,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 063.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 063.wav,Ruby-crowned Kinglet,9.46615,0.0955461
+79,448,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 082.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 082.wav,Ruby-crowned Kinglet,9.47434,0.0954714
+80,399,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 033.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 033.wav,Ruby-crowned Kinglet,9.50528,0.0951902
+81,263,Gray Catbird - Chim mèo xám 034.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 034.wav,Gray Catbird,9.53227,0.0949463
+82,446,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 080.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 080.wav,Ruby-crowned Kinglet,9.5537,0.0947535
+83,19,American Goldfinch - Chim sẻ thông vàng châu Mỹ 019.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 019.wav,American Goldfinch,9.55853,0.0947102
+84,21,American Goldfinch - Chim sẻ thông vàng châu Mỹ 021.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 021.wav,American Goldfinch,9.5829,0.0944921
+85,275,Gray Catbird - Chim mèo xám 046.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 046.wav,Gray Catbird,9.62327,0.094133
+86,373,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 007.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 007.wav,Ruby-crowned Kinglet,9.63572,0.0940228
+87,17,American Goldfinch - Chim sẻ thông vàng châu Mỹ 017.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 017.wav,American Goldfinch,9.67926,0.0936395
+88,334,House Finch - Chim sẻ mặt đỏ 025.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 025.wav,House Finch,9.69549,0.0934973
+89,245,Gray Catbird - Chim mèo xám 016.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 016.wav,Gray Catbird,9.77167,0.0928361
+90,243,Gray Catbird - Chim mèo xám 014.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 014.wav,Gray Catbird,9.77997,0.0927646
+91,402,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 036.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 036.wav,Ruby-crowned Kinglet,9.78287,0.0927397
+92,459,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 093.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 093.wav,Ruby-crowned Kinglet,9.79123,0.0926678
+93,384,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 018.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 018.wav,Ruby-crowned Kinglet,9.80202,0.0925753
+94,249,Gray Catbird - Chim mèo xám 020.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 020.wav,Gray Catbird,9.80996,0.0925072
+95,383,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 017.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 017.wav,Ruby-crowned Kinglet,9.81099,0.0924985
+96,22,American Goldfinch - Chim sẻ thông vàng châu Mỹ 022.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 022.wav,American Goldfinch,9.82203,0.0924041
+97,397,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 031.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 031.wav,Ruby-crowned Kinglet,9.82442,0.0923837
+98,264,Gray Catbird - Chim mèo xám 035.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 035.wav,Gray Catbird,9.85573,0.0921173
+99,273,Gray Catbird - Chim mèo xám 044.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 044.wav,Gray Catbird,9.85894,0.09209
+100,440,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 074.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 074.wav,Ruby-crowned Kinglet,9.91079,0.0916524
+101,14,American Goldfinch - Chim sẻ thông vàng châu Mỹ 014.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 014.wav,American Goldfinch,9.93772,0.0914268
+102,64,American Goldfinch - Chim sẻ thông vàng châu Mỹ 064.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 064.wav,American Goldfinch,9.93938,0.0914129
+103,374,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 008.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 008.wav,Ruby-crowned Kinglet,9.96865,0.0911689
+104,15,American Goldfinch - Chim sẻ thông vàng châu Mỹ 015.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 015.wav,American Goldfinch,9.97335,0.0911298
+105,362,House Finch - Chim sẻ mặt đỏ 053.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 053.wav,House Finch,9.97425,0.0911224
+106,403,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 037.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 037.wav,Ruby-crowned Kinglet,10.0147,0.0907879
+107,23,American Goldfinch - Chim sẻ thông vàng châu Mỹ 023.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 023.wav,American Goldfinch,10.0222,0.0907263
+108,432,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 066.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 066.wav,Ruby-crowned Kinglet,10.0298,0.0906632
+109,250,Gray Catbird - Chim mèo xám 021.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 021.wav,Gray Catbird,10.0431,0.0905541
+110,428,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 062.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 062.wav,Ruby-crowned Kinglet,10.0443,0.0905447
+111,368,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 002.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 002.wav,Ruby-crowned Kinglet,10.0466,0.0905259
+112,270,Gray Catbird - Chim mèo xám 041.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 041.wav,Gray Catbird,10.0826,0.0902318
+113,235,Gray Catbird - Chim mèo xám 006.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 006.wav,Gray Catbird,10.105,0.0900499
+114,422,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 056.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 056.wav,Ruby-crowned Kinglet,10.1343,0.0898124
+115,242,Gray Catbird - Chim mèo xám 013.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 013.wav,Gray Catbird,10.1542,0.0896527
+116,256,Gray Catbird - Chim mèo xám 027.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 027.wav,Gray Catbird,10.1746,0.0894887
+117,252,Gray Catbird - Chim mèo xám 023.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 023.wav,Gray Catbird,10.2325,0.0890272
+118,233,Gray Catbird - Chim mèo xám 004.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 004.wav,Gray Catbird,10.254,0.0888575
+119,231,Gray Catbird - Chim mèo xám 002.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 002.wav,Gray Catbird,10.2549,0.0888503
+120,240,Gray Catbird - Chim mèo xám 011.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 011.wav,Gray Catbird,10.2645,0.0887742
+121,25,American Goldfinch - Chim sẻ thông vàng châu Mỹ 025.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 025.wav,American Goldfinch,10.2854,0.0886103
+122,304,Gray Catbird - Chim mèo xám 075.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 075.wav,Gray Catbird,10.2899,0.0885749
+123,251,Gray Catbird - Chim mèo xám 022.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 022.wav,Gray Catbird,10.2922,0.0885564
+124,311,House Finch - Chim sẻ mặt đỏ 002.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 002.wav,House Finch,10.3232,0.0883146
+125,294,Gray Catbird - Chim mèo xám 065.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 065.wav,Gray Catbird,10.3421,0.0881674
+126,269,Gray Catbird - Chim mèo xám 040.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 040.wav,Gray Catbird,10.3473,0.0881263
+127,276,Gray Catbird - Chim mèo xám 047.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 047.wav,Gray Catbird,10.3549,0.088068
+128,16,American Goldfinch - Chim sẻ thông vàng châu Mỹ 016.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 016.wav,American Goldfinch,10.3644,0.087994
+129,244,Gray Catbird - Chim mèo xám 015.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 015.wav,Gray Catbird,10.3977,0.087737
+130,443,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 077.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 077.wav,Ruby-crowned Kinglet,10.4159,0.087597
+131,390,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 024.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 024.wav,Ruby-crowned Kinglet,10.4578,0.0872769
+132,255,Gray Catbird - Chim mèo xám 026.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 026.wav,Gray Catbird,10.4794,0.0871126
+133,34,American Goldfinch - Chim sẻ thông vàng châu Mỹ 034.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 034.wav,American Goldfinch,10.4805,0.087104
+134,59,American Goldfinch - Chim sẻ thông vàng châu Mỹ 059.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 059.wav,American Goldfinch,10.5009,0.0869495
+135,29,American Goldfinch - Chim sẻ thông vàng châu Mỹ 029.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 029.wav,American Goldfinch,10.5079,0.0868969
+136,246,Gray Catbird - Chim mèo xám 017.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 017.wav,Gray Catbird,10.5276,0.0867483
+137,236,Gray Catbird - Chim mèo xám 007.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 007.wav,Gray Catbird,10.5353,0.0866906
+138,20,American Goldfinch - Chim sẻ thông vàng châu Mỹ 020.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 020.wav,American Goldfinch,10.5422,0.0866388
+139,314,House Finch - Chim sẻ mặt đỏ 005.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 005.wav,House Finch,10.5768,0.0863795
+140,274,Gray Catbird - Chim mèo xám 045.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 045.wav,Gray Catbird,10.5879,0.0862972
+141,367,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 001.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 001.wav,Ruby-crowned Kinglet,10.5916,0.0862696
+142,388,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 022.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 022.wav,Ruby-crowned Kinglet,10.595,0.0862444
+143,37,American Goldfinch - Chim sẻ thông vàng châu Mỹ 037.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 037.wav,American Goldfinch,10.6057,0.0861649
+144,26,American Goldfinch - Chim sẻ thông vàng châu Mỹ 026.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 026.wav,American Goldfinch,10.6123,0.0861153
+145,316,House Finch - Chim sẻ mặt đỏ 007.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 007.wav,House Finch,10.6409,0.0859041
+146,63,American Goldfinch - Chim sẻ thông vàng châu Mỹ 063.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 063.wav,American Goldfinch,10.6419,0.0858963
+147,287,Gray Catbird - Chim mèo xám 058.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 058.wav,Gray Catbird,10.6817,0.0856037
+148,58,American Goldfinch - Chim sẻ thông vàng châu Mỹ 058.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 058.wav,American Goldfinch,10.6936,0.0855168
+149,18,American Goldfinch - Chim sẻ thông vàng châu Mỹ 018.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 018.wav,American Goldfinch,10.7016,0.0854587
+150,253,Gray Catbird - Chim mèo xám 024.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 024.wav,Gray Catbird,10.7508,0.0851008
+151,393,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 027.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 027.wav,Ruby-crowned Kinglet,10.7783,0.084902
+152,35,American Goldfinch - Chim sẻ thông vàng châu Mỹ 035.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 035.wav,American Goldfinch,10.7971,0.0847664
+153,254,Gray Catbird - Chim mèo xám 025.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 025.wav,Gray Catbird,10.8001,0.0847452
+154,145,Blyth's Reed Warbler - Chim chích sậy Blyth 030.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 030.wav,Blyth's Reed Warbler,10.8318,0.0845178
+155,272,Gray Catbird - Chim mèo xám 043.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 043.wav,Gray Catbird,10.8344,0.0844994
+156,230,Gray Catbird - Chim mèo xám 001.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 001.wav,Gray Catbird,10.8362,0.0844864
+157,395,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 029.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 029.wav,Ruby-crowned Kinglet,10.8366,0.0844834
+158,27,American Goldfinch - Chim sẻ thông vàng châu Mỹ 027.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 027.wav,American Goldfinch,10.8388,0.0844681
+159,60,American Goldfinch - Chim sẻ thông vàng châu Mỹ 060.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 060.wav,American Goldfinch,10.85,0.0843878
+160,427,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 061.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 061.wav,Ruby-crowned Kinglet,10.8547,0.0843545
+161,372,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 006.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 006.wav,Ruby-crowned Kinglet,10.8551,0.0843521
+162,40,American Goldfinch - Chim sẻ thông vàng châu Mỹ 040.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 040.wav,American Goldfinch,10.861,0.0843097
+163,449,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 083.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 083.wav,Ruby-crowned Kinglet,10.8652,0.0842803
+164,404,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 038.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 038.wav,Ruby-crowned Kinglet,10.8817,0.0841629
+165,271,Gray Catbird - Chim mèo xám 042.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 042.wav,Gray Catbird,10.917,0.0839134
+166,43,American Goldfinch - Chim sẻ thông vàng châu Mỹ 043.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 043.wav,American Goldfinch,10.9271,0.0838424
+167,284,Gray Catbird - Chim mèo xám 055.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 055.wav,Gray Catbird,10.9598,0.0836131
+168,386,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 020.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 020.wav,Ruby-crowned Kinglet,10.9722,0.0835267
+169,293,Gray Catbird - Chim mèo xám 064.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 064.wav,Gray Catbird,10.9725,0.0835248
+170,239,Gray Catbird - Chim mèo xám 010.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 010.wav,Gray Catbird,10.9769,0.083494
+171,400,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 034.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 034.wav,Ruby-crowned Kinglet,11.0143,0.0832344
+172,444,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 078.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 078.wav,Ruby-crowned Kinglet,11.0308,0.0831197
+173,12,American Goldfinch - Chim sẻ thông vàng châu Mỹ 012.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 012.wav,American Goldfinch,11.0772,0.0828009
+174,424,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 058.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 058.wav,Ruby-crowned Kinglet,11.0813,0.0827725
+175,396,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 030.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 030.wav,Ruby-crowned Kinglet,11.0953,0.0826767
+176,46,American Goldfinch - Chim sẻ thông vàng châu Mỹ 046.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 046.wav,American Goldfinch,11.0974,0.0826625
+177,28,American Goldfinch - Chim sẻ thông vàng châu Mỹ 028.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 028.wav,American Goldfinch,11.0975,0.0826617
+178,234,Gray Catbird - Chim mèo xám 005.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 005.wav,Gray Catbird,11.098,0.0826582
+179,44,American Goldfinch - Chim sẻ thông vàng châu Mỹ 044.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 044.wav,American Goldfinch,11.1,0.0826449
+180,62,American Goldfinch - Chim sẻ thông vàng châu Mỹ 062.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 062.wav,American Goldfinch,11.1174,0.0825262
+181,318,House Finch - Chim sẻ mặt đỏ 009.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 009.wav,House Finch,11.1237,0.082483
+182,375,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 009.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 009.wav,Ruby-crowned Kinglet,11.1404,0.0823693
+183,5,American Goldfinch - Chim sẻ thông vàng châu Mỹ 005.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 005.wav,American Goldfinch,11.1426,0.082355
+184,313,House Finch - Chim sẻ mặt đỏ 004.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 004.wav,House Finch,11.1466,0.0823278
+185,66,American Goldfinch - Chim sẻ thông vàng châu Mỹ 066.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 066.wav,American Goldfinch,11.1671,0.0821892
+186,430,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 064.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 064.wav,Ruby-crowned Kinglet,11.1872,0.0820531
+187,54,American Goldfinch - Chim sẻ thông vàng châu Mỹ 054.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 054.wav,American Goldfinch,11.2206,0.081829
+188,65,American Goldfinch - Chim sẻ thông vàng châu Mỹ 065.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 065.wav,American Goldfinch,11.2451,0.0816652
+189,339,House Finch - Chim sẻ mặt đỏ 030.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 030.wav,House Finch,11.2609,0.0815603
+190,11,American Goldfinch - Chim sẻ thông vàng châu Mỹ 011.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 011.wav,American Goldfinch,11.2897,0.081369
+191,36,American Goldfinch - Chim sẻ thông vàng châu Mỹ 036.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 036.wav,American Goldfinch,11.3226,0.0811516
+192,10,American Goldfinch - Chim sẻ thông vàng châu Mỹ 010.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 010.wav,American Goldfinch,11.3272,0.0811215
+193,38,American Goldfinch - Chim sẻ thông vàng châu Mỹ 038.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 038.wav,American Goldfinch,11.3614,0.0808968
+194,452,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 086.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 086.wav,Ruby-crowned Kinglet,11.3965,0.080668
+195,24,American Goldfinch - Chim sẻ thông vàng châu Mỹ 024.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 024.wav,American Goldfinch,11.4723,0.0801776
+196,61,American Goldfinch - Chim sẻ thông vàng châu Mỹ 061.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 061.wav,American Goldfinch,11.5516,0.0796713
+197,327,House Finch - Chim sẻ mặt đỏ 018.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 018.wav,House Finch,11.5653,0.0795844
+198,13,American Goldfinch - Chim sẻ thông vàng châu Mỹ 013.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 013.wav,American Goldfinch,11.5692,0.0795594
+199,282,Gray Catbird - Chim mèo xám 053.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 053.wav,Gray Catbird,11.5756,0.0795193
+200,433,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 067.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 067.wav,Ruby-crowned Kinglet,11.603,0.0793464
+201,387,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 021.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 021.wav,Ruby-crowned Kinglet,11.6176,0.0792546
+202,283,Gray Catbird - Chim mèo xám 054.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 054.wav,Gray Catbird,11.6248,0.0792095
+203,288,Gray Catbird - Chim mèo xám 059.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 059.wav,Gray Catbird,11.6414,0.0791054
+204,445,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 079.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 079.wav,Ruby-crowned Kinglet,11.6702,0.0789256
+205,312,House Finch - Chim sẻ mặt đỏ 003.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 003.wav,House Finch,11.6723,0.078912
+206,45,American Goldfinch - Chim sẻ thông vàng châu Mỹ 045.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 045.wav,American Goldfinch,11.6838,0.0788405
+207,351,House Finch - Chim sẻ mặt đỏ 042.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 042.wav,House Finch,11.712,0.0786661
+208,371,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 005.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 005.wav,Ruby-crowned Kinglet,11.716,0.0786408
+209,39,American Goldfinch - Chim sẻ thông vàng châu Mỹ 039.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 039.wav,American Goldfinch,11.7212,0.0786088
+210,310,House Finch - Chim sẻ mặt đỏ 001.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 001.wav,House Finch,11.7343,0.078528
+211,337,House Finch - Chim sẻ mặt đỏ 028.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 028.wav,House Finch,11.7369,0.0785123
+212,332,House Finch - Chim sẻ mặt đỏ 023.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 023.wav,House Finch,11.7496,0.0784338
+213,421,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 055.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 055.wav,Ruby-crowned Kinglet,11.7599,0.0783704
+214,48,American Goldfinch - Chim sẻ thông vàng châu Mỹ 048.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 048.wav,American Goldfinch,11.7795,0.0782505
+215,30,American Goldfinch - Chim sẻ thông vàng châu Mỹ 030.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 030.wav,American Goldfinch,11.7838,0.0782241
+216,3,American Goldfinch - Chim sẻ thông vàng châu Mỹ 003.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 003.wav,American Goldfinch,11.8036,0.0781033
+217,394,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 028.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 028.wav,Ruby-crowned Kinglet,11.8149,0.078034
+218,329,House Finch - Chim sẻ mặt đỏ 020.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 020.wav,House Finch,11.8255,0.0779696
+219,160,Blyth's Reed Warbler - Chim chích sậy Blyth 045.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 045.wav,Blyth's Reed Warbler,11.8431,0.077863
+220,8,American Goldfinch - Chim sẻ thông vàng châu Mỹ 008.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 008.wav,American Goldfinch,11.8585,0.0777696
+221,55,American Goldfinch - Chim sẻ thông vàng châu Mỹ 055.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 055.wav,American Goldfinch,11.8978,0.0775329
+222,257,Gray Catbird - Chim mèo xám 028.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 028.wav,Gray Catbird,11.899,0.0775256
+223,164,Blyth's Reed Warbler - Chim chích sậy Blyth 049.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 049.wav,Blyth's Reed Warbler,11.9222,0.0773862
+224,260,Gray Catbird - Chim mèo xám 031.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 031.wav,Gray Catbird,11.9298,0.0773406
+225,6,American Goldfinch - Chim sẻ thông vàng châu Mỹ 006.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 006.wav,American Goldfinch,11.9542,0.0771949
+226,335,House Finch - Chim sẻ mặt đỏ 026.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 026.wav,House Finch,11.9922,0.0769694
+227,328,House Finch - Chim sẻ mặt đỏ 019.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 019.wav,House Finch,12.0173,0.0768208
+228,330,House Finch - Chim sẻ mặt đỏ 021.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 021.wav,House Finch,12.0272,0.0767626
+229,259,Gray Catbird - Chim mèo xám 030.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 030.wav,Gray Catbird,12.0355,0.0767135
+230,333,House Finch - Chim sẻ mặt đỏ 024.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 024.wav,House Finch,12.0499,0.0766287
+231,331,House Finch - Chim sẻ mặt đỏ 022.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 022.wav,House Finch,12.0562,0.076592
+232,128,Blyth's Reed Warbler - Chim chích sậy Blyth 013.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 013.wav,Blyth's Reed Warbler,12.143,0.076086
+233,420,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 054.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 054.wav,Ruby-crowned Kinglet,12.185,0.075844
+234,9,American Goldfinch - Chim sẻ thông vàng châu Mỹ 009.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 009.wav,American Goldfinch,12.251,0.075466
+235,392,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 026.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 026.wav,Ruby-crowned Kinglet,12.2916,0.0752353
+236,369,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 003.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 003.wav,Ruby-crowned Kinglet,12.3278,0.0750312
+237,341,House Finch - Chim sẻ mặt đỏ 032.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 032.wav,House Finch,12.3341,0.0749957
+238,336,House Finch - Chim sẻ mặt đỏ 027.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 027.wav,House Finch,12.3481,0.0749173
+239,121,Blyth's Reed Warbler - Chim chích sậy Blyth 006.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 006.wav,Blyth's Reed Warbler,12.3542,0.0748827
+240,56,American Goldfinch - Chim sẻ thông vàng châu Mỹ 056.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 056.wav,American Goldfinch,12.3598,0.0748517
+241,52,American Goldfinch - Chim sẻ thông vàng châu Mỹ 052.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 052.wav,American Goldfinch,12.3738,0.0747732
+242,47,American Goldfinch - Chim sẻ thông vàng châu Mỹ 047.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 047.wav,American Goldfinch,12.4656,0.0742633
+243,7,American Goldfinch - Chim sẻ thông vàng châu Mỹ 007.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 007.wav,American Goldfinch,12.5026,0.0740596
+244,53,American Goldfinch - Chim sẻ thông vàng châu Mỹ 053.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 053.wav,American Goldfinch,12.5249,0.0739374
+245,4,American Goldfinch - Chim sẻ thông vàng châu Mỹ 004.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 004.wav,American Goldfinch,12.5737,0.0736719
+246,441,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 075.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 075.wav,Ruby-crowned Kinglet,12.7338,0.072813
+247,57,American Goldfinch - Chim sẻ thông vàng châu Mỹ 057.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 057.wav,American Goldfinch,12.774,0.0726006
+248,338,House Finch - Chim sẻ mặt đỏ 029.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 029.wav,House Finch,12.7849,0.0725429
+249,261,Gray Catbird - Chim mèo xám 032.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 032.wav,Gray Catbird,12.8448,0.0722291
+250,159,Blyth's Reed Warbler - Chim chích sậy Blyth 044.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 044.wav,Blyth's Reed Warbler,12.8485,0.0722098
+251,139,Blyth's Reed Warbler - Chim chích sậy Blyth 024.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 024.wav,Blyth's Reed Warbler,12.8604,0.0721478
+252,358,House Finch - Chim sẻ mặt đỏ 049.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 049.wav,House Finch,12.9338,0.0717682
+253,262,Gray Catbird - Chim mèo xám 033.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 033.wav,Gray Catbird,12.9438,0.0717166
+254,42,American Goldfinch - Chim sẻ thông vàng châu Mỹ 042.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 042.wav,American Goldfinch,12.9441,0.0717147
+255,131,Blyth's Reed Warbler - Chim chích sậy Blyth 016.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 016.wav,Blyth's Reed Warbler,13.009,0.0713825
+256,258,Gray Catbird - Chim mèo xám 029.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 029.wav,Gray Catbird,13.0118,0.0713683
+257,340,House Finch - Chim sẻ mặt đỏ 031.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 031.wav,House Finch,13.0457,0.0711959
+258,381,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 015.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 015.wav,Ruby-crowned Kinglet,13.0511,0.0711686
+259,354,House Finch - Chim sẻ mặt đỏ 045.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 045.wav,House Finch,13.1699,0.0705724
+260,356,House Finch - Chim sẻ mặt đỏ 047.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 047.wav,House Finch,13.2695,0.0700796
+261,343,House Finch - Chim sẻ mặt đỏ 034.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 034.wav,House Finch,13.4204,0.0693462
+262,280,Gray Catbird - Chim mèo xám 051.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 051.wav,Gray Catbird,13.444,0.069233
+263,143,Blyth's Reed Warbler - Chim chích sậy Blyth 028.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 028.wav,Blyth's Reed Warbler,13.4504,0.0692022
+264,41,American Goldfinch - Chim sẻ thông vàng châu Mỹ 041.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 041.wav,American Goldfinch,13.5271,0.0688369
+265,431,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 065.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 065.wav,Ruby-crowned Kinglet,13.5289,0.0688281
+266,342,House Finch - Chim sẻ mặt đỏ 033.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 033.wav,House Finch,13.5555,0.0687028
+267,156,Blyth's Reed Warbler - Chim chích sậy Blyth 041.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 041.wav,Blyth's Reed Warbler,13.6022,0.0684828
+268,173,Blyth's Reed Warbler - Chim chích sậy Blyth 058.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 058.wav,Blyth's Reed Warbler,13.6075,0.0684578
+269,524,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 066.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 066.wav,White-breasted Wood Wren,13.6082,0.0684547
+270,31,American Goldfinch - Chim sẻ thông vàng châu Mỹ 031.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 031.wav,American Goldfinch,13.616,0.0684182
+271,286,Gray Catbird - Chim mèo xám 057.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 057.wav,Gray Catbird,13.6213,0.0683933
+272,133,Blyth's Reed Warbler - Chim chích sậy Blyth 018.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 018.wav,Blyth's Reed Warbler,13.6376,0.0683171
+273,157,Blyth's Reed Warbler - Chim chích sậy Blyth 042.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 042.wav,Blyth's Reed Warbler,13.6897,0.0680747
+274,158,Blyth's Reed Warbler - Chim chích sậy Blyth 043.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 043.wav,Blyth's Reed Warbler,13.7985,0.0675743
+275,175,Blyth's Reed Warbler - Chim chích sậy Blyth 060.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 060.wav,Blyth's Reed Warbler,13.864,0.0672765
+276,349,House Finch - Chim sẻ mặt đỏ 040.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 040.wav,House Finch,13.8789,0.0672093
+277,323,House Finch - Chim sẻ mặt đỏ 014.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 014.wav,House Finch,13.8833,0.0671893
+278,217,Common Nightingale - Chim dạ oanh 036.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 036.wav,Common Nightingale,13.9216,0.067017
+279,2,American Goldfinch - Chim sẻ thông vàng châu Mỹ 002.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 002.wav,American Goldfinch,13.9277,0.0669897
+280,169,Blyth's Reed Warbler - Chim chích sậy Blyth 054.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 054.wav,Blyth's Reed Warbler,13.9365,0.0669501
+281,140,Blyth's Reed Warbler - Chim chích sậy Blyth 025.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 025.wav,Blyth's Reed Warbler,13.9522,0.0668798
+282,177,Blyth's Reed Warbler - Chim chích sậy Blyth 062.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 062.wav,Blyth's Reed Warbler,13.9972,0.0666793
+283,1,American Goldfinch - Chim sẻ thông vàng châu Mỹ 001.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 001.wav,American Goldfinch,14.0043,0.0666476
+284,281,Gray Catbird - Chim mèo xám 052.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 052.wav,Gray Catbird,14.0349,0.0665121
+285,212,Common Nightingale - Chim dạ oanh 031.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 031.wav,Common Nightingale,14.0476,0.0664556
+286,163,Blyth's Reed Warbler - Chim chích sậy Blyth 048.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 048.wav,Blyth's Reed Warbler,14.0727,0.0663451
+287,376,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 010.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 010.wav,Ruby-crowned Kinglet,14.0765,0.0663283
+288,355,House Finch - Chim sẻ mặt đỏ 046.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 046.wav,House Finch,14.0954,0.0662453
+289,32,American Goldfinch - Chim sẻ thông vàng châu Mỹ 032.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 032.wav,American Goldfinch,14.1646,0.0659429
+290,211,Common Nightingale - Chim dạ oanh 030.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 030.wav,Common Nightingale,14.2182,0.0657109
+291,125,Blyth's Reed Warbler - Chim chích sậy Blyth 010.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 010.wav,Blyth's Reed Warbler,14.3278,0.065241
+292,322,House Finch - Chim sẻ mặt đỏ 013.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 013.wav,House Finch,14.3676,0.0650719
+293,317,House Finch - Chim sẻ mặt đỏ 008.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 008.wav,House Finch,14.3895,0.0649794
+294,179,Blyth's Reed Warbler - Chim chích sậy Blyth 064.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 064.wav,Blyth's Reed Warbler,14.3908,0.0649738
+295,154,Blyth's Reed Warbler - Chim chích sậy Blyth 039.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 039.wav,Blyth's Reed Warbler,14.4009,0.0649313
+296,189,Common Nightingale - Chim dạ oanh 008.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 008.wav,Common Nightingale,14.4532,0.0647114
+297,152,Blyth's Reed Warbler - Chim chích sậy Blyth 037.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 037.wav,Blyth's Reed Warbler,14.5095,0.0644767
+298,227,Common Nightingale - Chim dạ oanh 046.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 046.wav,Common Nightingale,14.5135,0.0644602
+299,33,American Goldfinch - Chim sẻ thông vàng châu Mỹ 033.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 033.wav,American Goldfinch,14.527,0.0644041
+300,277,Gray Catbird - Chim mèo xám 048.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 048.wav,Gray Catbird,14.5374,0.0643609
+301,320,House Finch - Chim sẻ mặt đỏ 011.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 011.wav,House Finch,14.5468,0.0643217
+302,147,Blyth's Reed Warbler - Chim chích sậy Blyth 032.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 032.wav,Blyth's Reed Warbler,14.5594,0.0642699
+303,221,Common Nightingale - Chim dạ oanh 040.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 040.wav,Common Nightingale,14.5627,0.0642562
+304,353,House Finch - Chim sẻ mặt đỏ 044.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 044.wav,House Finch,14.6182,0.064028
+305,206,Common Nightingale - Chim dạ oanh 025.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 025.wav,Common Nightingale,14.6327,0.0639686
+306,522,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 064.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 064.wav,White-breasted Wood Wren,14.6562,0.0638723
+307,220,Common Nightingale - Chim dạ oanh 039.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 039.wav,Common Nightingale,14.6943,0.0637175
+308,171,Blyth's Reed Warbler - Chim chích sậy Blyth 056.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 056.wav,Blyth's Reed Warbler,14.7859,0.0633478
+309,184,Common Nightingale - Chim dạ oanh 003.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 003.wav,Common Nightingale,14.8183,0.0632179
+310,137,Blyth's Reed Warbler - Chim chích sậy Blyth 022.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 022.wav,Blyth's Reed Warbler,14.8595,0.0630538
+311,117,Blyth's Reed Warbler - Chim chích sậy Blyth 002.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 002.wav,Blyth's Reed Warbler,14.8944,0.0629154
+312,136,Blyth's Reed Warbler - Chim chích sậy Blyth 021.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 021.wav,Blyth's Reed Warbler,14.8971,0.0629045
+313,352,House Finch - Chim sẻ mặt đỏ 043.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 043.wav,House Finch,14.9133,0.0628405
+314,132,Blyth's Reed Warbler - Chim chích sậy Blyth 017.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 017.wav,Blyth's Reed Warbler,15.0132,0.0624483
+315,130,Blyth's Reed Warbler - Chim chích sậy Blyth 015.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 015.wav,Blyth's Reed Warbler,15.0236,0.0624079
+316,495,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 037.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 037.wav,White-breasted Wood Wren,15.114,0.0620577
+317,191,Common Nightingale - Chim dạ oanh 010.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 010.wav,Common Nightingale,15.1218,0.0620278
+318,215,Common Nightingale - Chim dạ oanh 034.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 034.wav,Common Nightingale,15.1223,0.0620258
+319,135,Blyth's Reed Warbler - Chim chích sậy Blyth 020.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 020.wav,Blyth's Reed Warbler,15.1232,0.0620223
+320,350,House Finch - Chim sẻ mặt đỏ 041.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 041.wav,House Finch,15.1286,0.0620018
+321,146,Blyth's Reed Warbler - Chim chích sậy Blyth 031.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 031.wav,Blyth's Reed Warbler,15.1621,0.0618731
+322,190,Common Nightingale - Chim dạ oanh 009.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 009.wav,Common Nightingale,15.2045,0.0617113
+323,172,Blyth's Reed Warbler - Chim chích sậy Blyth 057.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 057.wav,Blyth's Reed Warbler,15.2167,0.0616647
+324,346,House Finch - Chim sẻ mặt đỏ 037.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 037.wav,House Finch,15.2397,0.0615777
+325,213,Common Nightingale - Chim dạ oanh 032.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 032.wav,Common Nightingale,15.2635,0.0614876
+326,344,House Finch - Chim sẻ mặt đỏ 035.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 035.wav,House Finch,15.2897,0.0613885
+327,214,Common Nightingale - Chim dạ oanh 033.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 033.wav,Common Nightingale,15.3186,0.0612798
+328,142,Blyth's Reed Warbler - Chim chích sậy Blyth 027.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 027.wav,Blyth's Reed Warbler,15.3753,0.0610676
+329,218,Common Nightingale - Chim dạ oanh 037.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 037.wav,Common Nightingale,15.3815,0.0610446
+330,357,House Finch - Chim sẻ mặt đỏ 048.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 048.wav,House Finch,15.4164,0.0609146
+331,347,House Finch - Chim sẻ mặt đỏ 038.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 038.wav,House Finch,15.4522,0.0607823
+332,149,Blyth's Reed Warbler - Chim chích sậy Blyth 034.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 034.wav,Blyth's Reed Warbler,15.4645,0.0607369
+333,279,Gray Catbird - Chim mèo xám 050.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 050.wav,Gray Catbird,15.5931,0.0602661
+334,194,Common Nightingale - Chim dạ oanh 013.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 013.wav,Common Nightingale,15.5977,0.0602493
+335,155,Blyth's Reed Warbler - Chim chích sậy Blyth 040.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 040.wav,Blyth's Reed Warbler,15.6308,0.0601292
+336,200,Common Nightingale - Chim dạ oanh 019.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 019.wav,Common Nightingale,15.6923,0.0599079
+337,226,Common Nightingale - Chim dạ oanh 045.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 045.wav,Common Nightingale,15.7846,0.0595786
+338,123,Blyth's Reed Warbler - Chim chích sậy Blyth 008.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 008.wav,Blyth's Reed Warbler,15.8248,0.0594362
+339,201,Common Nightingale - Chim dạ oanh 020.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 020.wav,Common Nightingale,15.9557,0.0589774
+340,345,House Finch - Chim sẻ mặt đỏ 036.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 036.wav,House Finch,15.991,0.0588547
+341,278,Gray Catbird - Chim mèo xám 049.wav,dataset_wav/Gray Catbird - Chim mèo xám/Gray Catbird - Chim mèo xám 049.wav,Gray Catbird,15.9918,0.0588518
+342,178,Blyth's Reed Warbler - Chim chích sậy Blyth 063.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 063.wav,Blyth's Reed Warbler,16.0297,0.058721
+343,229,Common Nightingale - Chim dạ oanh 048.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 048.wav,Common Nightingale,16.0304,0.0587185
+344,161,Blyth's Reed Warbler - Chim chích sậy Blyth 046.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 046.wav,Blyth's Reed Warbler,16.0452,0.0586676
+345,423,Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 057.wav,dataset_wav/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ/Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 057.wav,Ruby-crowned Kinglet,16.0718,0.0585761
+346,359,House Finch - Chim sẻ mặt đỏ 050.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 050.wav,House Finch,16.0971,0.0584893
+347,504,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 046.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 046.wav,White-breasted Wood Wren,16.319,0.05774
+348,176,Blyth's Reed Warbler - Chim chích sậy Blyth 061.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 061.wav,Blyth's Reed Warbler,16.3416,0.0576649
+349,198,Common Nightingale - Chim dạ oanh 017.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 017.wav,Common Nightingale,16.4284,0.0573776
+350,180,Blyth's Reed Warbler - Chim chích sậy Blyth 065.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 065.wav,Blyth's Reed Warbler,16.4344,0.0573578
+351,168,Blyth's Reed Warbler - Chim chích sậy Blyth 053.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 053.wav,Blyth's Reed Warbler,16.4583,0.0572794
+352,193,Common Nightingale - Chim dạ oanh 012.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 012.wav,Common Nightingale,16.582,0.0568763
+353,185,Common Nightingale - Chim dạ oanh 004.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 004.wav,Common Nightingale,16.6242,0.0567402
+354,204,Common Nightingale - Chim dạ oanh 023.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 023.wav,Common Nightingale,16.6281,0.0567277
+355,127,Blyth's Reed Warbler - Chim chích sậy Blyth 012.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 012.wav,Blyth's Reed Warbler,16.7054,0.0564799
+356,219,Common Nightingale - Chim dạ oanh 038.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 038.wav,Common Nightingale,16.7542,0.0563248
+357,141,Blyth's Reed Warbler - Chim chích sậy Blyth 026.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 026.wav,Blyth's Reed Warbler,16.8263,0.0560968
+358,511,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 053.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 053.wav,White-breasted Wood Wren,16.8529,0.0560133
+359,202,Common Nightingale - Chim dạ oanh 021.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 021.wav,Common Nightingale,16.8694,0.0559616
+360,348,House Finch - Chim sẻ mặt đỏ 039.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 039.wav,House Finch,16.8745,0.0559458
+361,216,Common Nightingale - Chim dạ oanh 035.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 035.wav,Common Nightingale,16.8947,0.0558825
+362,199,Common Nightingale - Chim dạ oanh 018.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 018.wav,Common Nightingale,16.9181,0.0558096
+363,124,Blyth's Reed Warbler - Chim chích sậy Blyth 009.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 009.wav,Blyth's Reed Warbler,16.9212,0.0557998
+364,153,Blyth's Reed Warbler - Chim chích sậy Blyth 038.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 038.wav,Blyth's Reed Warbler,16.9302,0.055772
+365,469,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 010.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 010.wav,White-breasted Wood Wren,17.0054,0.0555389
+366,134,Blyth's Reed Warbler - Chim chích sậy Blyth 019.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 019.wav,Blyth's Reed Warbler,17.0074,0.0555329
+367,126,Blyth's Reed Warbler - Chim chích sậy Blyth 011.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 011.wav,Blyth's Reed Warbler,17.1166,0.055198
+368,319,House Finch - Chim sẻ mặt đỏ 010.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 010.wav,House Finch,17.2107,0.0549129
+369,502,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 044.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 044.wav,White-breasted Wood Wren,17.279,0.0547077
+370,510,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 052.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 052.wav,White-breasted Wood Wren,17.3012,0.0546413
+371,506,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 048.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 048.wav,White-breasted Wood Wren,17.3348,0.054541
+372,321,House Finch - Chim sẻ mặt đỏ 012.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 012.wav,House Finch,17.363,0.0544574
+373,478,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 019.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 019.wav,White-breasted Wood Wren,17.3939,0.0543658
+374,507,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 049.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 049.wav,White-breasted Wood Wren,17.4243,0.0542762
+375,151,Blyth's Reed Warbler - Chim chích sậy Blyth 036.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 036.wav,Blyth's Reed Warbler,17.4521,0.0541944
+376,468,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 009.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 009.wav,White-breasted Wood Wren,17.489,0.0540861
+377,490,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 032.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 032.wav,White-breasted Wood Wren,17.6049,0.0537493
+378,197,Common Nightingale - Chim dạ oanh 016.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 016.wav,Common Nightingale,17.6077,0.0537412
+379,122,Blyth's Reed Warbler - Chim chích sậy Blyth 007.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 007.wav,Blyth's Reed Warbler,17.6109,0.0537318
+380,166,Blyth's Reed Warbler - Chim chích sậy Blyth 051.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 051.wav,Blyth's Reed Warbler,17.6949,0.0534906
+381,207,Common Nightingale - Chim dạ oanh 026.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 026.wav,Common Nightingale,17.7064,0.0534576
+382,92,Asian Koel - Chim tu hú châu Á 028.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 028.wav,Asian Koel,17.7312,0.053387
+383,118,Blyth's Reed Warbler - Chim chích sậy Blyth 003.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 003.wav,Blyth's Reed Warbler,17.8091,0.0531658
+384,521,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 063.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 063.wav,White-breasted Wood Wren,17.8893,0.05294
+385,138,Blyth's Reed Warbler - Chim chích sậy Blyth 023.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 023.wav,Blyth's Reed Warbler,17.8975,0.052917
+386,208,Common Nightingale - Chim dạ oanh 027.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 027.wav,Common Nightingale,17.9962,0.0526422
+387,144,Blyth's Reed Warbler - Chim chích sậy Blyth 029.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 029.wav,Blyth's Reed Warbler,18.0072,0.0526117
+388,167,Blyth's Reed Warbler - Chim chích sậy Blyth 052.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 052.wav,Blyth's Reed Warbler,18.0388,0.0525243
+389,205,Common Nightingale - Chim dạ oanh 024.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 024.wav,Common Nightingale,18.124,0.0522902
+390,475,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 016.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 016.wav,White-breasted Wood Wren,18.1873,0.0521177
+391,505,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 047.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 047.wav,White-breasted Wood Wren,18.2447,0.0519624
+392,148,Blyth's Reed Warbler - Chim chích sậy Blyth 033.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 033.wav,Blyth's Reed Warbler,18.2553,0.0519338
+393,174,Blyth's Reed Warbler - Chim chích sậy Blyth 059.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 059.wav,Blyth's Reed Warbler,18.2579,0.0519268
+394,150,Blyth's Reed Warbler - Chim chích sậy Blyth 035.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 035.wav,Blyth's Reed Warbler,18.2614,0.0519173
+395,477,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 018.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 018.wav,White-breasted Wood Wren,18.2848,0.0518542
+396,119,Blyth's Reed Warbler - Chim chích sậy Blyth 004.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 004.wav,Blyth's Reed Warbler,18.3503,0.0516787
+397,523,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 065.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 065.wav,White-breasted Wood Wren,18.3785,0.0516036
+398,50,American Goldfinch - Chim sẻ thông vàng châu Mỹ 050.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 050.wav,American Goldfinch,18.4655,0.0513729
+399,484,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 025.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 025.wav,White-breasted Wood Wren,18.5621,0.0511194
+400,497,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 039.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 039.wav,White-breasted Wood Wren,18.6287,0.0509459
+401,192,Common Nightingale - Chim dạ oanh 011.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 011.wav,Common Nightingale,18.6367,0.050925
+402,203,Common Nightingale - Chim dạ oanh 022.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 022.wav,Common Nightingale,18.7434,0.0506499
+403,464,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 005.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 005.wav,White-breasted Wood Wren,18.7619,0.0506024
+404,49,American Goldfinch - Chim sẻ thông vàng châu Mỹ 049.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 049.wav,American Goldfinch,18.8501,0.0503776
+405,224,Common Nightingale - Chim dạ oanh 043.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 043.wav,Common Nightingale,18.8746,0.0503155
+406,499,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 041.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 041.wav,White-breasted Wood Wren,18.8755,0.0503132
+407,518,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 060.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 060.wav,White-breasted Wood Wren,18.9875,0.0500312
+408,486,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 027.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 027.wav,White-breasted Wood Wren,19.1557,0.0496139
+409,196,Common Nightingale - Chim dạ oanh 015.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 015.wav,Common Nightingale,19.2754,0.0493208
+410,365,House Finch - Chim sẻ mặt đỏ 056.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 056.wav,House Finch,19.281,0.0493072
+411,494,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 036.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 036.wav,White-breasted Wood Wren,19.3275,0.0491945
+412,170,Blyth's Reed Warbler - Chim chích sậy Blyth 055.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 055.wav,Blyth's Reed Warbler,19.3553,0.0491273
+413,186,Common Nightingale - Chim dạ oanh 005.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 005.wav,Common Nightingale,19.3831,0.0490602
+414,116,Blyth's Reed Warbler - Chim chích sậy Blyth 001.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 001.wav,Blyth's Reed Warbler,19.4452,0.0489112
+415,120,Blyth's Reed Warbler - Chim chích sậy Blyth 005.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 005.wav,Blyth's Reed Warbler,19.4926,0.0487982
+416,129,Blyth's Reed Warbler - Chim chích sậy Blyth 014.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 014.wav,Blyth's Reed Warbler,19.5295,0.0487104
+417,491,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 033.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 033.wav,White-breasted Wood Wren,19.592,0.0485624
+418,474,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 015.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 015.wav,White-breasted Wood Wren,19.6092,0.048522
+419,462,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 003.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 003.wav,White-breasted Wood Wren,19.6524,0.0484206
+420,485,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 026.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 026.wav,White-breasted Wood Wren,19.6625,0.0483969
+421,496,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 038.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 038.wav,White-breasted Wood Wren,19.6834,0.048348
+422,513,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 055.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 055.wav,White-breasted Wood Wren,19.6888,0.0483353
+423,526,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 068.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 068.wav,White-breasted Wood Wren,19.7453,0.0482038
+424,460,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 001.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 001.wav,White-breasted Wood Wren,19.7899,0.0481003
+425,165,Blyth's Reed Warbler - Chim chích sậy Blyth 050.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 050.wav,Blyth's Reed Warbler,19.8798,0.0478933
+426,480,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 021.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 021.wav,White-breasted Wood Wren,19.9841,0.0476551
+427,503,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 045.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 045.wav,White-breasted Wood Wren,20.0069,0.0476035
+428,360,House Finch - Chim sẻ mặt đỏ 051.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 051.wav,House Finch,20.0416,0.047525
+429,467,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 008.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 008.wav,White-breasted Wood Wren,20.0927,0.0474098
+430,519,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 061.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 061.wav,White-breasted Wood Wren,20.1406,0.0473025
+431,162,Blyth's Reed Warbler - Chim chích sậy Blyth 047.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 047.wav,Blyth's Reed Warbler,20.1534,0.0472736
+432,473,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 014.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 014.wav,White-breasted Wood Wren,20.3308,0.0468806
+433,487,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 028.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 028.wav,White-breasted Wood Wren,20.3632,0.0468094
+434,501,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 043.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 043.wav,White-breasted Wood Wren,20.3645,0.0468067
+435,51,American Goldfinch - Chim sẻ thông vàng châu Mỹ 051.wav,dataset_wav/American Goldfinch - Chim sẻ thông vàng châu Mỹ/American Goldfinch - Chim sẻ thông vàng châu Mỹ 051.wav,American Goldfinch,20.4544,0.0466104
+436,366,House Finch - Chim sẻ mặt đỏ 057.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 057.wav,House Finch,20.5261,0.0464552
+437,466,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 007.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 007.wav,White-breasted Wood Wren,20.5923,0.0463127
+438,515,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 057.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 057.wav,White-breasted Wood Wren,20.6169,0.04626
+439,520,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 062.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 062.wav,White-breasted Wood Wren,20.6518,0.0461855
+440,210,Common Nightingale - Chim dạ oanh 029.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 029.wav,Common Nightingale,20.6688,0.0461493
+441,508,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 050.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 050.wav,White-breasted Wood Wren,20.7487,0.0459798
+442,471,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 012.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 012.wav,White-breasted Wood Wren,20.7568,0.0459626
+443,481,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 022.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 022.wav,White-breasted Wood Wren,20.7791,0.0459156
+444,187,Common Nightingale - Chim dạ oanh 006.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 006.wav,Common Nightingale,20.7874,0.045898
+445,209,Common Nightingale - Chim dạ oanh 028.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 028.wav,Common Nightingale,20.7906,0.0458913
+446,94,Asian Koel - Chim tu hú châu Á 030.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 030.wav,Asian Koel,20.8065,0.0458578
+447,516,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 058.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 058.wav,White-breasted Wood Wren,20.9746,0.0455071
+448,493,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 035.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 035.wav,White-breasted Wood Wren,21.0641,0.0453224
+449,73,Asian Koel - Chim tu hú châu Á 007.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 007.wav,Asian Koel,21.2133,0.045018
+450,91,Asian Koel - Chim tu hú châu Á 027.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 027.wav,Asian Koel,21.2266,0.0449912
+451,72,Asian Koel - Chim tu hú châu Á 006.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 006.wav,Asian Koel,21.2486,0.0449467
+452,472,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 013.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 013.wav,White-breasted Wood Wren,21.35,0.0447428
+453,183,Common Nightingale - Chim dạ oanh 002.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 002.wav,Common Nightingale,21.376,0.0446907
+454,525,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 067.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 067.wav,White-breasted Wood Wren,21.4106,0.0446217
+455,87,Asian Koel - Chim tu hú châu Á 023.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 023.wav,Asian Koel,21.4378,0.0445677
+456,527,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 069.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 069.wav,White-breasted Wood Wren,21.5653,0.0443158
+457,78,Asian Koel - Chim tu hú châu Á 012.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 012.wav,Asian Koel,21.651,0.0441482
+458,465,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 006.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 006.wav,White-breasted Wood Wren,21.6626,0.0441256
+459,514,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 056.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 056.wav,White-breasted Wood Wren,21.6681,0.0441149
+460,111,Asian Koel - Chim tu hú châu Á 047.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 047.wav,Asian Koel,21.7199,0.0440143
+461,461,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 002.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 002.wav,White-breasted Wood Wren,21.7425,0.0439706
+462,476,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 017.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 017.wav,White-breasted Wood Wren,21.777,0.0439039
+463,83,Asian Koel - Chim tu hú châu Á 019.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 019.wav,Asian Koel,21.8042,0.0438516
+464,512,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 054.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 054.wav,White-breasted Wood Wren,21.8067,0.0438467
+465,100,Asian Koel - Chim tu hú châu Á 036.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 036.wav,Asian Koel,21.842,0.043779
+466,69,Asian Koel - Chim tu hú châu Á 003.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 003.wav,Asian Koel,21.8737,0.0437184
+467,110,Asian Koel - Chim tu hú châu Á 046.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 046.wav,Asian Koel,21.9308,0.0436095
+468,107,Asian Koel - Chim tu hú châu Á 043.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 043.wav,Asian Koel,22.0513,0.0433814
+469,195,Common Nightingale - Chim dạ oanh 014.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 014.wav,Common Nightingale,22.0628,0.0433598
+470,89,Asian Koel - Chim tu hú châu Á 025.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 025.wav,Asian Koel,22.112,0.0432675
+471,85,Asian Koel - Chim tu hú châu Á 021.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 021.wav,Asian Koel,22.2346,0.0430393
+472,482,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 023.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 023.wav,White-breasted Wood Wren,22.3729,0.0427846
+473,470,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 011.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 011.wav,White-breasted Wood Wren,22.4375,0.0426667
+474,98,Asian Koel - Chim tu hú châu Á 034.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 034.wav,Asian Koel,22.5482,0.0424662
+475,182,Common Nightingale - Chim dạ oanh 001.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 001.wav,Common Nightingale,22.5799,0.0424091
+476,364,House Finch - Chim sẻ mặt đỏ 055.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 055.wav,House Finch,22.6136,0.0423484
+477,82,Asian Koel - Chim tu hú châu Á 018.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 018.wav,Asian Koel,22.6361,0.0423082
+478,108,Asian Koel - Chim tu hú châu Á 044.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 044.wav,Asian Koel,22.6467,0.0422892
+479,95,Asian Koel - Chim tu hú châu Á 031.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 031.wav,Asian Koel,22.7095,0.0421773
+480,222,Common Nightingale - Chim dạ oanh 041.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 041.wav,Common Nightingale,22.7718,0.0420666
+481,463,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 004.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 004.wav,White-breasted Wood Wren,22.781,0.0420504
+482,479,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 020.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 020.wav,White-breasted Wood Wren,22.8576,0.0419153
+483,101,Asian Koel - Chim tu hú châu Á 037.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 037.wav,Asian Koel,22.8789,0.041878
+484,228,Common Nightingale - Chim dạ oanh 047.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 047.wav,Common Nightingale,22.9043,0.0418336
+485,363,House Finch - Chim sẻ mặt đỏ 054.wav,dataset_wav/House Finch - Chim sẻ mặt đỏ/House Finch - Chim sẻ mặt đỏ 054.wav,House Finch,22.9723,0.0417148
+486,71,Asian Koel - Chim tu hú châu Á 005.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 005.wav,Asian Koel,22.9882,0.0416872
+487,106,Asian Koel - Chim tu hú châu Á 042.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 042.wav,Asian Koel,23.0033,0.041661
+488,102,Asian Koel - Chim tu hú châu Á 038.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 038.wav,Asian Koel,23.0736,0.0415392
+489,77,Asian Koel - Chim tu hú châu Á 011.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 011.wav,Asian Koel,23.1091,0.0414781
+490,105,Asian Koel - Chim tu hú châu Á 041.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 041.wav,Asian Koel,23.1103,0.0414761
+491,509,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 051.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 051.wav,White-breasted Wood Wren,23.2121,0.0413016
+492,79,Asian Koel - Chim tu hú châu Á 013.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 013.wav,Asian Koel,23.2269,0.0412764
+493,517,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 059.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 059.wav,White-breasted Wood Wren,23.3037,0.041146
+494,500,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 042.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 042.wav,White-breasted Wood Wren,23.39,0.0410004
+495,93,Asian Koel - Chim tu hú châu Á 029.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 029.wav,Asian Koel,23.4828,0.0408449
+496,68,Asian Koel - Chim tu hú châu Á 002.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 002.wav,Asian Koel,23.5,0.0408164
+497,99,Asian Koel - Chim tu hú châu Á 035.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 035.wav,Asian Koel,23.5336,0.0407605
+498,84,Asian Koel - Chim tu hú châu Á 020.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 020.wav,Asian Koel,23.5797,0.040684
+499,81,Asian Koel - Chim tu hú châu Á 016.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 016.wav,Asian Koel,23.6421,0.040581
+500,80,Asian Koel - Chim tu hú châu Á 015.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 015.wav,Asian Koel,23.6449,0.0405764
+501,492,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 034.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 034.wav,White-breasted Wood Wren,23.671,0.0405334
+502,498,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 040.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 040.wav,White-breasted Wood Wren,23.7981,0.0403257
+503,86,Asian Koel - Chim tu hú châu Á 022.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 022.wav,Asian Koel,23.9727,0.0400438
+504,113,Asian Koel - Chim tu hú châu Á 049.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 049.wav,Asian Koel,24.0042,0.0399933
+505,483,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 024.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 024.wav,White-breasted Wood Wren,24.1914,0.0396961
+506,223,Common Nightingale - Chim dạ oanh 042.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 042.wav,Common Nightingale,24.2636,0.0395827
+507,90,Asian Koel - Chim tu hú châu Á 026.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 026.wav,Asian Koel,24.2933,0.0395362
+508,528,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 070.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 070.wav,White-breasted Wood Wren,24.2983,0.0395284
+509,74,Asian Koel - Chim tu hú châu Á 008.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 008.wav,Asian Koel,24.3927,0.0393815
+510,114,Asian Koel - Chim tu hú châu Á 050.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 050.wav,Asian Koel,24.3978,0.0393735
+511,75,Asian Koel - Chim tu hú châu Á 009.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 009.wav,Asian Koel,24.4248,0.0393317
+512,88,Asian Koel - Chim tu hú châu Á 024.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 024.wav,Asian Koel,24.5068,0.0392053
+513,104,Asian Koel - Chim tu hú châu Á 040.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 040.wav,Asian Koel,24.5948,0.0390704
+514,488,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 029.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 029.wav,White-breasted Wood Wren,24.7546,0.038828
+515,115,Asian Koel - Chim tu hú châu Á 051.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 051.wav,Asian Koel,24.7786,0.0387919
+516,489,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 031.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 031.wav,White-breasted Wood Wren,24.8354,0.0387066
+517,70,Asian Koel - Chim tu hú châu Á 004.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 004.wav,Asian Koel,24.8588,0.0386715
+518,67,Asian Koel - Chim tu hú châu Á 001.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 001.wav,Asian Koel,25.0589,0.0383747
+519,188,Common Nightingale - Chim dạ oanh 007.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 007.wav,Common Nightingale,25.0808,0.0383424
+520,97,Asian Koel - Chim tu hú châu Á 033.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 033.wav,Asian Koel,25.3549,0.0379436
+521,103,Asian Koel - Chim tu hú châu Á 039.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 039.wav,Asian Koel,25.5475,0.0376683
+522,96,Asian Koel - Chim tu hú châu Á 032.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 032.wav,Asian Koel,25.847,0.0372482
+523,181,Blyth's Reed Warbler - Chim chích sậy Blyth 066.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 066.wav,Blyth's Reed Warbler,26.1108,0.0368856
+524,76,Asian Koel - Chim tu hú châu Á 010.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 010.wav,Asian Koel,26.1155,0.0368793
+525,109,Asian Koel - Chim tu hú châu Á 045.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 045.wav,Asian Koel,26.208,0.0367539
+526,112,Asian Koel - Chim tu hú châu Á 048.wav,dataset_wav/Asian Koel - Chim tu hú châu Á/Asian Koel - Chim tu hú châu Á 048.wav,Asian Koel,26.4848,0.0363838
+527,225,Common Nightingale - Chim dạ oanh 044.wav,dataset_wav/Common Nightingale - Chim dạ oanh/Common Nightingale - Chim dạ oanh 044.wav,Common Nightingale,31.6069,0.0306683

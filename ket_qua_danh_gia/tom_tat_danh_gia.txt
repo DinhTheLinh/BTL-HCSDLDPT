@@ -1,0 +1,45 @@
+TÓM TẮT ĐÁNH GIÁ (danh_gia.py)
+Số file trong CSDL: 528 | số kết quả trả về: 5
+
+== (a) LOÀI ĐÃ CÓ - leave-one-out (loo_theo_loai.csv) ==
+                               so_file  precision_at_5_TB  top1_ti_le_dung  so_file_5_5_cung_loai  so_file_0_5_cung_loai  muc_ngau_nhien
+American Goldfinch                66.0             0.9545           1.0000                  58.00                  0.000          0.1233
+Asian Koel                        49.0             0.9673           0.9592                  45.00                  0.000          0.0911
+Blyth's Reed Warbler              66.0             0.7545           0.8788                  30.00                  1.000          0.1233
+Common Nightingale                48.0             0.7417           0.8750                  24.00                  3.000          0.0892
+Gray Catbird                      80.0             0.9900           1.0000                  76.00                  0.000          0.1499
+House Finch                       57.0             0.9088           1.0000                  45.00                  0.000          0.1063
+Ruby-crowned Kinglet              93.0             0.9634           0.9785                  88.00                  2.000          0.1746
+White-breasted Wood Wren          69.0             0.6754           0.7101                  20.00                  3.000          0.1290
+TẤT CẢ (TB trên từng file)       528.0             0.8769           0.9280                 386.00                  9.000          0.1292
+TB 8 loài (mỗi loài như nhau)     66.0             0.8695           0.9252                  48.25                  1.125          0.1233
+
+== Ma trận nhầm lẫn: % loài trong 5 kết quả (hàng = loài truy vấn) ==
+                          American Goldfinch  Asian Koel  Blyth's Reed Warbler  Common Nightingale  Gray Catbird  House Finch  Ruby-crowned Kinglet  White-breasted Wood Wren
+American Goldfinch                      95.5         0.0                   0.0                 1.2           0.9          2.4                   0.0                       0.0
+Asian Koel                               0.0        96.7                   0.0                 0.0           0.0          0.0                   0.0                       3.3
+Blyth's Reed Warbler                     2.1         0.0                  75.5                 1.5           6.4          7.6                   1.8                       5.2
+Common Nightingale                       1.2         1.7                   4.2                74.2          11.2          0.8                   0.8                       5.8
+Gray Catbird                             0.0         0.0                   0.0                 0.2          99.0          0.5                   0.2                       0.0
+House Finch                              4.9         0.0                   0.4                 0.4           1.4         90.9                   0.0                       2.1
+Ruby-crowned Kinglet                     0.4         0.0                   0.0                 0.0           2.2          1.1                  96.3                       0.0
+White-breasted Wood Wren                 0.6         1.7                  11.9                 5.2           2.9          9.9                   0.3                      67.5
+
+== (b) LOÀI CHƯA CÓ (loai_chua_co.csv) ==
+                                        file_truy_van loai_xuat_hien_nhieu_nhat  so_lan  khoang_cach_top1  khoang_cach_top5
+        Bewick's Wren - Chim tiêu liêu Bewick 001.wav      Blyth's Reed Warbler       3             9.126             9.627
+        Bewick's Wren - Chim tiêu liêu Bewick 002.wav              Gray Catbird       3             9.857            10.553
+        Bewick's Wren - Chim tiêu liêu Bewick 003.wav              Gray Catbird       3             8.051             8.482
+        Bewick's Wren - Chim tiêu liêu Bewick 004.wav        American Goldfinch       5             7.018             8.863
+        Bewick's Wren - Chim tiêu liêu Bewick 005.wav        American Goldfinch       3            12.377            13.045
+Blue gray Gnatcatcher- Chim bắt ruồi xám xanh 001.wav              Gray Catbird       3             8.162             8.538
+Blue gray Gnatcatcher- Chim bắt ruồi xám xanh 002.wav        American Goldfinch       3             9.810            10.427
+Blue gray Gnatcatcher- Chim bắt ruồi xám xanh 003.wav              Gray Catbird       2             9.101             9.924
+Blue gray Gnatcatcher- Chim bắt ruồi xám xanh 004.wav              Gray Catbird       3             9.664            10.530
+Blue gray Gnatcatcher- Chim bắt ruồi xám xanh 005.wav        American Goldfinch       4             7.832             9.012
+
+== So sánh khoảng cách tới kết quả số 1 ==
+                       nhom_truy_van  so_file  d_top1_trung_vi  d_top1_TB  d_top1_min  d_top1_max
+Loài đã có (528 file, leave-one-out)      528            5.373      6.223       1.800      18.661
+            Loài chưa có (query_wav)       10            9.113      9.100       7.018      12.377
+Tỉ lệ file loài đã có có d_top1 nhỏ hơn d_top1 nhỏ nhất của loài chưa có: 63.4%

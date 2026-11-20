@@ -1,0 +1,116 @@
+﻿hang,feature,bo,mo_ta,fisher_ratio,anova_F,p_value,loai_cao_nhat,loai_thap_nhat
+1,C_f0_mean,C,Tan so dinh theo thoi gian - trung binh (Hz),4.36804,324.483,3.53309e-185,American Goldfinch,Asian Koel
+2,B_zcr_mean,B,Ti le qua 0 - trung binh,3.72448,276.675,8.5917e-171,American Goldfinch,Asian Koel
+3,A_ddmfcc18_std,A,Delta-delta MFCC he so 18 - do lech chuan,3.13916,233.195,6.71418e-156,Ruby-crowned Kinglet,White-breasted Wood Wren
+4,A_ddmfcc17_std,A,Delta-delta MFCC he so 17 - do lech chuan,3.07641,228.533,3.52142e-154,Ruby-crowned Kinglet,White-breasted Wood Wren
+5,A_ddmfcc12_std,A,Delta-delta MFCC he so 12 - do lech chuan,2.98042,221.402,1.69428e-151,Ruby-crowned Kinglet,Asian Koel
+6,A_ddmfcc19_std,A,Delta-delta MFCC he so 19 - do lech chuan,2.91268,216.37,1.44841e-149,Ruby-crowned Kinglet,White-breasted Wood Wren
+7,A_ddmfcc11_std,A,Delta-delta MFCC he so 11 - do lech chuan,2.90784,216.011,1.99597e-149,Ruby-crowned Kinglet,Asian Koel
+8,A_ddmfcc13_std,A,Delta-delta MFCC he so 13 - do lech chuan,2.88361,214.211,9.99979e-149,Ruby-crowned Kinglet,Asian Koel
+9,A_ddmfcc16_std,A,Delta-delta MFCC he so 16 - do lech chuan,2.83409,210.532,2.78222e-147,Ruby-crowned Kinglet,White-breasted Wood Wren
+10,A_ddmfcc10_std,A,Delta-delta MFCC he so 10 - do lech chuan,2.63156,195.487,3.55397e-141,Ruby-crowned Kinglet,Asian Koel
+11,C_f0_max,C,Tan so dinh - phan vi 95% (Hz),2.43564,180.933,6.15876e-135,American Goldfinch,Asian Koel
+12,A_ddmfcc09_std,A,Delta-delta MFCC he so 9 - do lech chuan,2.3866,177.291,2.54797e-133,American Goldfinch,Asian Koel
+13,B_syl_rate,B,So am tiet / giay,2.29576,170.542,2.90934e-130,American Goldfinch,Asian Koel
+14,A_mfcc04_mean,A,MFCC he so 4 - trung binh,2.27452,168.964,1.552e-129,House Finch,Asian Koel
+15,A_contrast3_mean,A,Spectral contrast dai 1250-2500 Hz - trung binh (dB),2.17141,161.305,6.14006e-126,Asian Koel,American Goldfinch
+16,A_ddmfcc08_std,A,Delta-delta MFCC he so 8 - do lech chuan,2.11187,156.882,8.28925e-124,American Goldfinch,Asian Koel
+17,C_f0_min,C,Tan so dinh - phan vi 5% (Hz),2.10941,156.699,1.01739e-123,American Goldfinch,Asian Koel
+18,A_ddmfcc15_std,A,Delta-delta MFCC he so 15 - do lech chuan,2.03801,151.395,4.15399e-121,Ruby-crowned Kinglet,Asian Koel
+19,A_band90_low,A,Dai 90% nang luong - tan so duoi (Hz),2.03243,150.981,6.6835e-121,American Goldfinch,Asian Koel
+20,A_ddmfcc07_std,A,Delta-delta MFCC he so 7 - do lech chuan,1.86233,138.345,2.04887e-114,American Goldfinch,Asian Koel
+21,C_f0_std,C,Tan so dinh theo thoi gian - do lech chuan (Hz),1.86139,138.275,2.2312e-114,Ruby-crowned Kinglet,Asian Koel
+22,A_ddmfcc06_std,A,Delta-delta MFCC he so 6 - do lech chuan,1.83446,136.274,2.57567e-113,American Goldfinch,Asian Koel
+23,A_dmfcc02_std,A,Delta MFCC he so 2 - do lech chuan,1.77525,131.875,6.05298e-111,Gray Catbird,White-breasted Wood Wren
+24,A_ddmfcc20_std,A,Delta-delta MFCC he so 20 - do lech chuan,1.68868,125.445,2.18934e-107,Ruby-crowned Kinglet,Common Nightingale
+25,A_centroid_mean,A,Trong tam pho - trung binh (Hz),1.62401,120.64,1.18547e-104,American Goldfinch,Asian Koel
+26,A_ddmfcc02_std,A,Delta-delta MFCC he so 2 - do lech chuan,1.62246,120.526,1.37998e-104,American Goldfinch,Asian Koel
+27,C_f0_range,C,Khoang bien thien cao do = max - min (Hz),1.6106,119.644,4.45584e-104,Gray Catbird,Asian Koel
+28,C_f0_jump_mean,C,Buoc nhay cao do TB giua 2 khung trong am tiet (Hz),1.60603,119.305,7.00926e-104,American Goldfinch,Asian Koel
+29,A_ddmfcc14_std,A,Delta-delta MFCC he so 14 - do lech chuan,1.56313,116.118,5.10973e-102,American Goldfinch,Asian Koel
+30,A_mfcc02_std,A,MFCC he so 2 - do lech chuan,1.53746,114.211,6.88685e-101,Gray Catbird,White-breasted Wood Wren
+31,A_band90_high,A,Dai 90% nang luong - tan so tren (Hz),1.49151,110.798,7.73644e-99,American Goldfinch,Asian Koel
+32,A_ddmfcc04_std,A,Delta-delta MFCC he so 4 - do lech chuan,1.48784,110.525,1.13262e-98,American Goldfinch,Asian Koel
+33,B_zcr_std,B,Ti le qua 0 - do lech chuan,1.43126,106.322,4.31088e-96,Ruby-crowned Kinglet,Asian Koel
+34,A_dmfcc11_std,A,Delta MFCC he so 11 - do lech chuan,1.41969,105.462,1.4785e-95,Ruby-crowned Kinglet,White-breasted Wood Wren
+35,A_dmfcc10_std,A,Delta MFCC he so 10 - do lech chuan,1.40565,104.419,6.64443e-95,Ruby-crowned Kinglet,White-breasted Wood Wren
+36,A_dmfcc17_std,A,Delta MFCC he so 17 - do lech chuan,1.39825,103.87,1.4719e-94,Ruby-crowned Kinglet,Common Nightingale
+37,A_dmfcc01_std,A,Delta MFCC he so 1 - do lech chuan,1.34519,99.9287,4.74495e-92,Gray Catbird,White-breasted Wood Wren
+38,A_dmfcc18_std,A,Delta MFCC he so 18 - do lech chuan,1.30265,96.768,5.35473e-90,Ruby-crowned Kinglet,Common Nightingale
+39,A_dmfcc09_std,A,Delta MFCC he so 9 - do lech chuan,1.29443,96.1577,1.34707e-89,Gray Catbird,White-breasted Wood Wren
+40,A_centroid_std,A,Trong tam pho - do lech chuan (Hz),1.26304,93.8256,4.71424e-88,Gray Catbird,Asian Koel
+41,A_dmfcc16_std,A,Delta MFCC he so 16 - do lech chuan,1.24314,92.3479,4.60013e-87,Ruby-crowned Kinglet,Common Nightingale
+42,A_ddmfcc01_std,A,Delta-delta MFCC he so 1 - do lech chuan,1.22386,90.915,4.26976e-86,Gray Catbird,White-breasted Wood Wren
+43,A_ddmfcc05_std,A,Delta-delta MFCC he so 5 - do lech chuan,1.19507,88.7767,1.22991e-84,American Goldfinch,Asian Koel
+44,A_dmfcc08_std,A,Delta MFCC he so 8 - do lech chuan,1.17562,87.3314,1.2219e-83,Gray Catbird,White-breasted Wood Wren
+45,A_dmfcc07_std,A,Delta MFCC he so 7 - do lech chuan,1.16706,86.6955,3.37718e-83,American Goldfinch,Asian Koel
+46,A_dmfcc19_std,A,Delta MFCC he so 19 - do lech chuan,1.15197,85.5747,2.04638e-82,Ruby-crowned Kinglet,Common Nightingale
+47,A_dmfcc06_std,A,Delta MFCC he so 6 - do lech chuan,1.12848,83.8303,3.46376e-81,American Goldfinch,Asian Koel
+48,A_dmfcc12_std,A,Delta MFCC he so 12 - do lech chuan,1.12243,83.3802,7.22268e-81,Ruby-crowned Kinglet,Common Nightingale
+49,A_dmfcc03_std,A,Delta MFCC he so 3 - do lech chuan,1.11952,83.1644,1.02818e-80,Gray Catbird,Asian Koel
+50,A_ddmfcc03_std,A,Delta-delta MFCC he so 3 - do lech chuan,1.11309,82.6869,2.24948e-80,Gray Catbird,Asian Koel
+51,A_mfcc03_std,A,MFCC he so 3 - do lech chuan,1.09959,81.6841,1.17357e-79,Gray Catbird,Asian Koel
+52,A_dmfcc04_std,A,Delta MFCC he so 4 - do lech chuan,1.01283,75.2389,6.18989e-75,American Goldfinch,Asian Koel
+53,A_contrast4_mean,A,Spectral contrast dai 2500-5000 Hz - trung binh (dB),0.98176,72.9307,3.40013e-73,Blyth's Reed Warbler,Ruby-crowned Kinglet
+54,C_dom_freq,C,Tan so chu dao: dinh cua pho trung binh (Hz),0.955894,71.0092,1.00091e-71,American Goldfinch,Asian Koel
+55,A_mfcc01_std,A,MFCC he so 1 - do lech chuan,0.846246,62.864,2.79123e-65,Gray Catbird,White-breasted Wood Wren
+56,A_dmfcc15_std,A,Delta MFCC he so 15 - do lech chuan,0.820787,60.9728,9.90246e-64,Ruby-crowned Kinglet,Common Nightingale
+57,A_mfcc05_mean,A,MFCC he so 5 - trung binh,0.810559,60.2129,4.2114e-63,White-breasted Wood Wren,American Goldfinch
+58,A_dmfcc05_std,A,Delta MFCC he so 5 - do lech chuan,0.807018,59.9499,6.96421e-63,American Goldfinch,Asian Koel
+59,A_mfcc06_mean,A,MFCC he so 6 - trung binh,0.801995,59.5768,1.42381e-62,Asian Koel,House Finch
+60,A_dmfcc13_std,A,Delta MFCC he so 13 - do lech chuan,0.790181,58.6992,7.71402e-62,Ruby-crowned Kinglet,Common Nightingale
+61,A_mfcc17_std,A,MFCC he so 17 - do lech chuan,0.782429,58.1233,2.35145e-61,Ruby-crowned Kinglet,Common Nightingale
+62,A_band90_width,A,Dai 90% nang luong - do rong (Hz),0.763728,56.734,3.52911e-60,Gray Catbird,Asian Koel
+63,A_mfcc07_mean,A,MFCC he so 7 - trung binh,0.757269,56.2543,9.05089e-60,Asian Koel,Common Nightingale
+64,A_mfcc18_std,A,MFCC he so 18 - do lech chuan,0.739614,54.9428,1.20884e-58,Gray Catbird,Common Nightingale
+65,A_mfcc15_std,A,MFCC he so 15 - do lech chuan,0.723692,53.76,1.27963e-57,Ruby-crowned Kinglet,Common Nightingale
+66,A_dmfcc20_std,A,Delta MFCC he so 20 - do lech chuan,0.708666,52.6437,1.20958e-56,Ruby-crowned Kinglet,Common Nightingale
+67,A_mfcc19_std,A,MFCC he so 19 - do lech chuan,0.681919,50.6569,6.91395e-55,Asian Koel,Common Nightingale
+68,A_mfcc16_std,A,MFCC he so 16 - do lech chuan,0.677996,50.3654,1.2581e-54,Ruby-crowned Kinglet,Common Nightingale
+69,A_contrast2_mean,A,Spectral contrast dai 625-1250 Hz - trung binh (dB),0.673643,50.042,2.4487e-54,Asian Koel,Ruby-crowned Kinglet
+70,B_gap_mean,B,Khoang lang giua am tiet - trung binh (s),0.645151,47.9255,1.99408e-52,White-breasted Wood Wren,Ruby-crowned Kinglet
+71,A_mfcc11_std,A,MFCC he so 11 - do lech chuan,0.628613,46.6969,2.6518e-51,Ruby-crowned Kinglet,White-breasted Wood Wren
+72,A_mfcc10_std,A,MFCC he so 10 - do lech chuan,0.619258,46.002,1.15903e-50,Ruby-crowned Kinglet,White-breasted Wood Wren
+73,A_mfcc14_std,A,MFCC he so 14 - do lech chuan,0.614794,45.6704,2.34942e-50,Ruby-crowned Kinglet,Common Nightingale
+74,A_mfcc09_std,A,MFCC he so 9 - do lech chuan,0.590522,43.8673,1.13273e-48,Gray Catbird,White-breasted Wood Wren
+75,B_gap_std,B,Khoang lang giua am tiet - do lech chuan (s),0.574922,42.7085,1.40908e-47,White-breasted Wood Wren,Ruby-crowned Kinglet
+76,A_contrast5_mean,A,Spectral contrast dai 5000-10000 Hz - trung binh (dB),0.56594,42.0412,6.08087e-47,Blyth's Reed Warbler,House Finch
+77,A_mfcc20_std,A,MFCC he so 20 - do lech chuan,0.546972,40.6322,1.36947e-45,Blyth's Reed Warbler,Common Nightingale
+78,A_dmfcc14_std,A,Delta MFCC he so 14 - do lech chuan,0.543524,40.3761,2.42156e-45,Ruby-crowned Kinglet,Common Nightingale
+79,A_mfcc12_std,A,MFCC he so 12 - do lech chuan,0.541905,40.2558,3.16579e-45,Ruby-crowned Kinglet,Common Nightingale
+80,A_bandwidth_mean,A,Bang thong pho - trung binh (Hz),0.537238,39.9091,6.8665e-45,Asian Koel,Blyth's Reed Warbler
+81,A_mfcc10_mean,A,MFCC he so 10 - trung binh,0.492236,36.5661,1.34801e-41,House Finch,Asian Koel
+82,A_mfcc13_std,A,MFCC he so 13 - do lech chuan,0.445183,33.0707,4.72162e-38,Ruby-crowned Kinglet,Common Nightingale
+83,B_rms_mean,B,Nang luong RMS - trung binh,0.428406,31.8244,9.20338e-37,Asian Koel,Common Nightingale
+84,A_mfcc07_std,A,MFCC he so 7 - do lech chuan,0.405915,30.1537,5.19103e-35,Gray Catbird,Asian Koel
+85,A_mfcc08_mean,A,MFCC he so 8 - trung binh,0.387824,28.8098,1.38905e-33,Ruby-crowned Kinglet,Blyth's Reed Warbler
+86,B_syl_dur_mean,B,Do dai am tiet - trung binh (s),0.386612,28.7197,1.73368e-33,Asian Koel,American Goldfinch
+87,A_mfcc01_mean,A,MFCC he so 1 - trung binh,0.377079,28.0116,9.96761e-33,White-breasted Wood Wren,Blyth's Reed Warbler
+88,A_mfcc04_std,A,MFCC he so 4 - do lech chuan,0.356709,26.4984,4.34351e-31,Common Nightingale,Asian Koel
+89,A_mfcc06_std,A,MFCC he so 6 - do lech chuan,0.350614,26.0456,1.35714e-30,Blyth's Reed Warbler,Asian Koel
+90,A_flatness_std,A,Do phang pho - do lech chuan,0.347336,25.8021,2.50951e-30,American Goldfinch,Asian Koel
+91,B_syl_dur_std,B,Do dai am tiet - do lech chuan (s),0.34409,25.5609,4.61872e-30,Common Nightingale,American Goldfinch
+92,A_mfcc05_std,A,MFCC he so 5 - do lech chuan,0.33839,25.1376,1.35215e-29,Common Nightingale,Asian Koel
+93,B_active_ratio,B,Ti le thoi gian co tieng (0..1),0.335414,24.9165,2.37311e-29,Ruby-crowned Kinglet,White-breasted Wood Wren
+94,A_mfcc15_mean,A,MFCC he so 15 - trung binh,0.33246,24.697,4.1525e-29,Ruby-crowned Kinglet,Asian Koel
+95,B_rhythm_cv,B,Do deu nhip: CV khoang cach onset (nho = deu),0.320871,23.8362,3.76779e-28,Common Nightingale,Asian Koel
+96,A_mfcc02_mean,A,MFCC he so 2 - trung binh,0.316719,23.5277,8.33737e-28,Asian Koel,Gray Catbird
+97,A_mfcc08_std,A,MFCC he so 8 - do lech chuan,0.313999,23.3256,1.40462e-27,House Finch,Asian Koel
+98,A_mfcc12_mean,A,MFCC he so 12 - trung binh,0.303666,22.558,1.02738e-26,Asian Koel,Ruby-crowned Kinglet
+99,A_rolloff_std,A,Tan so rolloff 85% - do lech chuan (Hz),0.300868,22.3502,1.76504e-26,Gray Catbird,House Finch
+100,A_mfcc09_mean,A,MFCC he so 9 - trung binh,0.295428,21.9461,5.06891e-26,Blyth's Reed Warbler,Asian Koel
+101,C_f0_slope_mean,C,"Do doc cao do TB cua am tiet (Hz/s, + len, - xuong)",0.29496,21.9113,5.55094e-26,Asian Koel,American Goldfinch
+102,A_flatness_mean,A,Do phang pho - trung binh (0..1),0.251948,18.7161,2.67046e-22,American Goldfinch,Asian Koel
+103,A_mfcc03_mean,A,MFCC he so 3 - trung binh,0.249049,18.5008,4.76931e-22,American Goldfinch,Common Nightingale
+104,A_rolloff_mean,A,Tan so rolloff 85% - trung binh (Hz),0.216207,16.0611,3.67437e-19,American Goldfinch,Asian Koel
+105,A_mfcc13_mean,A,MFCC he so 13 - trung binh,0.197538,14.6742,1.70797e-17,Ruby-crowned Kinglet,Common Nightingale
+106,A_mfcc14_mean,A,MFCC he so 14 - trung binh,0.196845,14.6227,1.97134e-17,Gray Catbird,Ruby-crowned Kinglet
+107,B_rms_std,B,Nang luong RMS - do lech chuan,0.176941,13.1442,1.23942e-15,Asian Koel,American Goldfinch
+108,A_mfcc20_mean,A,MFCC he so 20 - trung binh,0.148643,11.042,4.82039e-13,Ruby-crowned Kinglet,Asian Koel
+109,A_bandwidth_std,A,Bang thong pho - do lech chuan (Hz),0.0910963,6.76715,1.0688e-07,Common Nightingale,Asian Koel
+110,A_mfcc17_mean,A,MFCC he so 17 - trung binh,0.059601,4.42751,8.55141e-05,Asian Koel,Common Nightingale
+111,A_mfcc16_mean,A,MFCC he so 16 - trung binh,0.0563854,4.18863,0.00016687,American Goldfinch,Asian Koel
+112,A_contrast1_mean,A,Spectral contrast dai 300-625 Hz - trung binh (dB),0.0494858,3.67609,0.000688979,House Finch,Common Nightingale
+113,A_mfcc19_mean,A,MFCC he so 19 - trung binh,0.0441794,3.2819,0.0020103,Blyth's Reed Warbler,Ruby-crowned Kinglet
+114,A_mfcc18_mean,A,MFCC he so 18 - trung binh,0.0240268,1.78484,0.0879928,Asian Koel,Blyth's Reed Warbler
+115,A_mfcc11_mean,A,MFCC he so 11 - trung binh,0.0223503,1.66031,0.11639,White-breasted Wood Wren,Common Nightingale

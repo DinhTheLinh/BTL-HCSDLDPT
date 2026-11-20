@@ -1,0 +1,9 @@
+﻿species,ten_viet,so_file,do_dai_TB_s,do_dai_DLC_s,do_dai_min_s,do_dai_max_s,tan_so_chu_dao_TB_Hz,tan_so_chu_dao_DLC_Hz,dai90_duoi_TB_Hz,dai90_tren_TB_Hz,bang_thong_dai90_TB_Hz,bang_thong_dai90_DLC_Hz,spectral_bandwidth_TB_Hz,trong_tam_pho_TB_Hz,am_tiet_moi_giay_TB,am_tiet_moi_giay_DLC,do_dai_am_tiet_TB_ms,khoang_lang_TB_ms,do_deu_nhip_CV_TB,ti_le_co_tieng_TB,f0_TB_Hz,f0_DLC_TB_Hz,f0_DLC_DLC_Hz,f0_khoang_bien_thien_TB_Hz,f0_do_doc_TB_Hz_s
+American Goldfinch,Chim sẻ thông vàng châu Mỹ,66,6.5,0,6.5,6.5,4666,763.1,3282,6704,3422,621.8,1358,4439,5.177,0.9241,107.2,93.37,0.7385,0.5375,4379,1227,159.1,3951,-9211
+Asian Koel,Chim tu hú châu Á,49,5,0,5,5,1499,172.1,1294,2303,1009,1741,1914,2474,0.9714,0.5276,518.9,805.3,0.3367,0.4407,1452,232.4,192,496,-167.8
+Blyth's Reed Warbler,Chim chích sậy Blyth,66,5,0,5,5,3989,821.6,2986,5272,2286,821.9,1044,4013,2.918,1.042,206.4,203.6,0.5192,0.5297,4009,1019,294.7,3118,-3674
+Common Nightingale,Chim dạ oanh,48,6,0,6,6,2936,646.1,2230,4940,2710,1344,1230,3707,2.125,1.179,444.9,231.6,1.086,0.5138,3561,1349,408,4053,-1111
+Gray Catbird,Chim mèo xám,80,6.5,0,6.5,6.5,3943,1148,2381,6305,3924,875.3,1317,3940,3.267,0.5381,153.5,166.2,0.5736,0.484,3645,1523,220.3,4786,-808.6
+House Finch,Chim sẻ mặt đỏ,57,6.5,0,6.5,6.5,3519,619.2,2747,5003,2257,1101,1273,3729,4.243,0.8923,131.7,98.77,0.6504,0.5305,3601,894.6,309.3,3027,-4011
+Ruby-crowned Kinglet,Chim hồng tước đầu đỏ,93,6.5,0,6.5,6.5,4657,1475,2608,6248,3640,529.5,1242,4277,4.885,1.052,126.4,83.45,0.5845,0.5794,4139,1552,164.3,4240,-1403
+White-breasted Wood Wren,Chim hồng tước rừng ngực trắng,69,5,0,5,5,3117,765.3,2425,4402,1976,1275,1437,3639,1.565,1.151,378.1,812.1,0.7605,0.4136,3253,876.6,457.5,2631,-651.5

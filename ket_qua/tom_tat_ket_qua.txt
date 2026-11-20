@@ -1,0 +1,315 @@
+TOM TAT KET QUA extract_features.py
+So file xu ly thanh cong: 528 | loi: 0 | file khong tach duoc am tiet: 0
+So dac trung: 115 (A=96, B=11, C=8)
+Tham so: SR=22050, n_fft=768, hop=176 (8 ms), dai 300-10000 Hz, dinh bien do=0.95, nguong = p20 + 0.3*(p98-p20) dB
+
+== 1. THONG KE THEO LOAI (species_stats.csv) ==
+species                             American Goldfinch         Asian Koel  Blyth's Reed Warbler Common Nightingale  Gray Catbird     House Finch   Ruby-crowned Kinglet        White-breasted Wood Wren
+ten_viet                    Chim sẻ thông vàng châu Mỹ  Chim tu hú châu Á  Chim chích sậy Blyth       Chim dạ oanh  Chim mèo xám  Chim sẻ mặt đỏ  Chim hồng tước đầu đỏ  Chim hồng tước rừng ngực trắng
+so_file                                             66                 49                    66                 48            80              57                     93                              69
+do_dai_TB_s                                        6.5                5.0                   5.0                6.0           6.5             6.5                    6.5                             5.0
+do_dai_DLC_s                                       0.0                0.0                   0.0                0.0           0.0             0.0                    0.0                             0.0
+do_dai_min_s                                       6.5                5.0                   5.0                6.0           6.5             6.5                    6.5                             5.0
+do_dai_max_s                                       6.5                5.0                   5.0                6.0           6.5             6.5                    6.5                             5.0
+tan_so_chu_dao_TB_Hz                          4666.397           1498.828              3988.645           2935.693      3943.447        3518.853               4656.729                        3116.593
+tan_so_chu_dao_DLC_Hz                          763.138            172.064               821.559            646.122      1148.411         619.238               1475.117                         765.289
+dai90_duoi_TB_Hz                              3282.182            1293.75              2985.502           2230.481      2380.854         2746.68               2608.065                        2425.034
+dai90_tren_TB_Hz                              6704.439           2302.734              5271.937           4940.076      6305.281        5003.259               6248.179                        4401.512
+bang_thong_dai90_TB_Hz                        3422.257           1008.984              2286.435           2709.595      3924.426        2256.579               3640.115                        1976.478
+bang_thong_dai90_DLC_Hz                         621.77           1740.863               821.888           1344.415       875.311        1100.859                529.486                        1275.178
+spectral_bandwidth_TB_Hz                      1358.062           1914.357              1043.683           1229.919      1317.342        1273.186               1242.477                         1437.03
+trong_tam_pho_TB_Hz                           4439.306           2474.468              4013.305           3707.084      3940.496        3729.213               4276.662                        3639.482
+am_tiet_moi_giay_TB                              5.177              0.971                 2.918              2.125         3.267           4.243                  4.885                           1.565
+am_tiet_moi_giay_DLC                             0.924              0.528                 1.042              1.179         0.538           0.892                  1.052                           1.151
+do_dai_am_tiet_TB_ms                           107.159            518.872               206.385            444.851       153.529         131.714                126.387                         378.112
+khoang_lang_TB_ms                               93.372            805.293               203.567            231.637       166.159           98.77                 83.448                         812.116
+do_deu_nhip_CV_TB                                0.738              0.337                 0.519              1.086         0.574            0.65                  0.584                           0.761
+ti_le_co_tieng_TB                                0.538              0.441                  0.53              0.514         0.484            0.53                  0.579                           0.414
+f0_TB_Hz                                      4379.101           1451.501              4008.555           3560.922      3644.949        3601.402               4139.094                         3252.66
+f0_DLC_TB_Hz                                  1227.117            232.386              1018.881           1349.206      1522.709         894.618               1551.839                         876.558
+f0_DLC_DLC_Hz                                  159.058            191.989               294.703            408.033       220.286         309.308                164.304                         457.453
+f0_khoang_bien_thien_TB_Hz                    3950.597            495.962              3117.548           4052.815      4786.418        3027.445               4240.073                        2631.333
+f0_do_doc_TB_Hz_s                            -9210.755           -167.836             -3674.051          -1111.252      -808.628        -4010.82              -1403.103                        -651.484
+
+== 2. FISHER THEO BO (fisher_theo_bo.csv) ==
+    so_dac_trung  fisher_TB  fisher_trung_vi  fisher_max  so_dt_trong_top20  so_dt_p_nho_hon_0_001
+bo                                                                                                
+A             96     1.0477           0.8045      3.1392                 15                     93
+B             11     0.9694           0.4284      3.7245                  2                     11
+C              8     1.9052           1.7360      4.3680                  3                      8
+
+== 3. 30 DAC TRUNG FISHER CAO NHAT (fisher_ranking.csv) ==
+ hang          feature bo  fisher_ratio    anova_F       p_value        loai_cao_nhat           loai_thap_nhat
+    1        C_f0_mean  C      4.368041 324.483039 3.533088e-185   American Goldfinch               Asian Koel
+    2       B_zcr_mean  B      3.724476 276.675378 8.591702e-171   American Goldfinch               Asian Koel
+    3   A_ddmfcc18_std  A      3.139162 233.194871 6.714183e-156 Ruby-crowned Kinglet White-breasted Wood Wren
+    4   A_ddmfcc17_std  A      3.076408 228.533164 3.521424e-154 Ruby-crowned Kinglet White-breasted Wood Wren
+    5   A_ddmfcc12_std  A      2.980417 221.402382 1.694277e-151 Ruby-crowned Kinglet               Asian Koel
+    6   A_ddmfcc19_std  A      2.912676 216.370238 1.448414e-149 Ruby-crowned Kinglet White-breasted Wood Wren
+    7   A_ddmfcc11_std  A      2.907838 216.010810 1.995968e-149 Ruby-crowned Kinglet               Asian Koel
+    8   A_ddmfcc13_std  A      2.883613 214.211240 9.999793e-149 Ruby-crowned Kinglet               Asian Koel
+    9   A_ddmfcc16_std  A      2.834086 210.532129 2.782224e-147 Ruby-crowned Kinglet White-breasted Wood Wren
+   10   A_ddmfcc10_std  A      2.631562 195.487474 3.553971e-141 Ruby-crowned Kinglet               Asian Koel
+   11         C_f0_max  C      2.435636 180.932977 6.158762e-135   American Goldfinch               Asian Koel
+   12   A_ddmfcc09_std  A      2.386603 177.290533 2.547970e-133   American Goldfinch               Asian Koel
+   13       B_syl_rate  B      2.295764 170.542459 2.909342e-130   American Goldfinch               Asian Koel
+   14    A_mfcc04_mean  A      2.274521 168.964436 1.551996e-129          House Finch               Asian Koel
+   15 A_contrast3_mean  A      2.171410 161.304707 6.140059e-126           Asian Koel       American Goldfinch
+   16   A_ddmfcc08_std  A      2.111874 156.882040 8.289252e-124   American Goldfinch               Asian Koel
+   17         C_f0_min  C      2.109411 156.699140 1.017386e-123   American Goldfinch               Asian Koel
+   18   A_ddmfcc15_std  A      2.038012 151.395158 4.153994e-121 Ruby-crowned Kinglet               Asian Koel
+   19     A_band90_low  A      2.032434 150.980793 6.683496e-121   American Goldfinch               Asian Koel
+   20   A_ddmfcc07_std  A      1.862332 138.344658 2.048875e-114   American Goldfinch               Asian Koel
+   21         C_f0_std  C      1.861389 138.274593 2.231200e-114 Ruby-crowned Kinglet               Asian Koel
+   22   A_ddmfcc06_std  A      1.834456 136.273840 2.575673e-113   American Goldfinch               Asian Koel
+   23    A_dmfcc02_std  A      1.775246 131.875452 6.052979e-111         Gray Catbird White-breasted Wood Wren
+   24   A_ddmfcc20_std  A      1.688683 125.445047 2.189340e-107 Ruby-crowned Kinglet       Common Nightingale
+   25  A_centroid_mean  A      1.624006 120.640466 1.185472e-104   American Goldfinch               Asian Koel
+   26   A_ddmfcc02_std  A      1.622464 120.525921 1.379982e-104   American Goldfinch               Asian Koel
+   27       C_f0_range  C      1.610598 119.644439 4.455842e-104         Gray Catbird               Asian Koel
+   28   C_f0_jump_mean  C      1.606026 119.304819 7.009260e-104   American Goldfinch               Asian Koel
+   29   A_ddmfcc14_std  A      1.563132 116.118396 5.109726e-102   American Goldfinch               Asian Koel
+   30     A_mfcc02_std  A      1.537461 114.211385 6.886851e-101         Gray Catbird White-breasted Wood Wren
+
+== 4. 10 DAC TRUNG FISHER THAP NHAT ==
+ hang          feature bo  fisher_ratio      p_value
+  106    A_mfcc14_mean  A      0.196845 1.971344e-17
+  107        B_rms_std  B      0.176941 1.239418e-15
+  108    A_mfcc20_mean  A      0.148643 4.820388e-13
+  109  A_bandwidth_std  A      0.091096 1.068798e-07
+  110    A_mfcc17_mean  A      0.059601 8.551407e-05
+  111    A_mfcc16_mean  A      0.056385 1.668697e-04
+  112 A_contrast1_mean  A      0.049486 6.889790e-04
+  113    A_mfcc19_mean  A      0.044179 2.010299e-03
+  114    A_mfcc18_mean  A      0.024027 8.799276e-02
+  115    A_mfcc11_mean  A      0.022350 1.163896e-01
+
+== 5. MUC DO KHAC NHAU TUNG CAP LOAI (so dac trung co Fisher cap > 1; it = giong nhau) ==
+              loai_1                   loai_2  so_dt_fisher_cap_lon_hon_1  fisher_cap_max
+  Common Nightingale White-breasted Wood Wren                          15           3.663
+Blyth's Reed Warbler White-breasted Wood Wren                          16           1.985
+          Asian Koel White-breasted Wood Wren                          17           9.796
+Blyth's Reed Warbler              House Finch                          17           2.771
+  American Goldfinch              House Finch                          18           6.100
+        Gray Catbird     Ruby-crowned Kinglet                          20           4.071
+Blyth's Reed Warbler       Common Nightingale                          20           2.543
+  American Goldfinch             Gray Catbird                          21          10.361
+        Gray Catbird              House Finch                          28           4.710
+  American Goldfinch     Ruby-crowned Kinglet                          28           6.214
+  Common Nightingale              House Finch                          30           3.210
+         House Finch     Ruby-crowned Kinglet                          32           5.492
+Blyth's Reed Warbler     Ruby-crowned Kinglet                          35          11.071
+  Common Nightingale             Gray Catbird                          37           6.571
+          Asian Koel     Blyth's Reed Warbler                          37          40.146
+  American Goldfinch     Blyth's Reed Warbler                          40           7.556
+         House Finch White-breasted Wood Wren                          41           3.651
+  Common Nightingale     Ruby-crowned Kinglet                          43          13.485
+Blyth's Reed Warbler             Gray Catbird                          45           6.616
+  American Goldfinch       Common Nightingale                          47           7.928
+          Asian Koel       Common Nightingale                          49          14.390
+          Asian Koel              House Finch                          59          50.649
+        Gray Catbird White-breasted Wood Wren                          61           8.406
+  American Goldfinch White-breasted Wood Wren                          62          12.029
+  American Goldfinch               Asian Koel                          65          95.124
+Ruby-crowned Kinglet White-breasted Wood Wren                          68          16.906
+          Asian Koel             Gray Catbird                          75          38.828
+          Asian Koel     Ruby-crowned Kinglet                          76         120.160
+
+== 6. TOP 5 DAC TRUNG PHAN BIET TUNG CAP (fisher_cap_loai.csv) ==
+              loai_1                   loai_2  hang          feature  fisher_cap  TB_loai_1  TB_loai_2
+  American Goldfinch               Asian Koel     1        C_f0_mean      95.124   4379.101   1451.501
+  American Goldfinch               Asian Koel     2         C_f0_max      58.464   6739.836   1670.011
+  American Goldfinch               Asian Koel     3     A_band90_low      44.220   3282.182   1293.750
+  American Goldfinch               Asian Koel     4       B_zcr_mean      42.358      0.383      0.145
+  American Goldfinch               Asian Koel     5         C_f0_min      39.446   2789.239   1174.049
+  American Goldfinch     Blyth's Reed Warbler     1   A_ddmfcc08_std       7.556      2.090      1.050
+  American Goldfinch     Blyth's Reed Warbler     2   A_ddmfcc12_std       6.852      1.570      0.842
+  American Goldfinch     Blyth's Reed Warbler     3   A_ddmfcc09_std       6.740      2.135      1.053
+  American Goldfinch     Blyth's Reed Warbler     4   A_ddmfcc07_std       6.671      1.990      1.045
+  American Goldfinch     Blyth's Reed Warbler     5   A_ddmfcc06_std       6.430      1.954      1.056
+  American Goldfinch       Common Nightingale     1     A_band90_low       7.928   3282.182   2230.481
+  American Goldfinch       Common Nightingale     2   A_ddmfcc19_std       6.281      1.214      0.679
+  American Goldfinch       Common Nightingale     3   A_ddmfcc16_std       6.082      1.285      0.737
+  American Goldfinch       Common Nightingale     4   A_ddmfcc17_std       5.939      1.426      0.767
+  American Goldfinch       Common Nightingale     5   A_ddmfcc18_std       5.421      1.388      0.752
+  American Goldfinch             Gray Catbird     1         C_f0_min      10.361   2789.239   1829.193
+  American Goldfinch             Gray Catbird     2    A_mfcc05_mean       6.460    -25.792      3.934
+  American Goldfinch             Gray Catbird     3 A_contrast3_mean       5.914     16.055     21.510
+  American Goldfinch             Gray Catbird     4     A_band90_low       5.313   3282.182   2380.854
+  American Goldfinch             Gray Catbird     5     A_mfcc03_std       3.969     22.683     37.138
+  American Goldfinch              House Finch     1   C_f0_jump_mean       6.100    294.432    157.912
+  American Goldfinch              House Finch     2        C_f0_mean       5.331   4379.101   3601.402
+  American Goldfinch              House Finch     3    A_mfcc06_mean       4.975      8.908    -13.843
+  American Goldfinch              House Finch     4       B_zcr_mean       4.669      0.383      0.320
+  American Goldfinch              House Finch     5  A_centroid_mean       3.217   4439.306   3729.213
+  American Goldfinch     Ruby-crowned Kinglet     1         C_f0_min       6.214   2789.239   2203.031
+  American Goldfinch     Ruby-crowned Kinglet     2   C_f0_jump_mean       4.319    294.432    165.446
+  American Goldfinch     Ruby-crowned Kinglet     3 A_contrast3_mean       3.554     16.055     19.449
+  American Goldfinch     Ruby-crowned Kinglet     4     A_band90_low       3.522   3282.182   2608.065
+  American Goldfinch     Ruby-crowned Kinglet     5    A_mfcc05_mean       3.197    -25.792     -4.426
+  American Goldfinch White-breasted Wood Wren     1    A_dmfcc02_std      12.029      7.107      1.732
+  American Goldfinch White-breasted Wood Wren     2   A_ddmfcc02_std      10.319      3.232      0.952
+  American Goldfinch White-breasted Wood Wren     3   A_ddmfcc07_std       8.351      1.990      0.934
+  American Goldfinch White-breasted Wood Wren     4   A_ddmfcc08_std       8.133      2.090      0.931
+  American Goldfinch White-breasted Wood Wren     5   A_ddmfcc09_std       8.118      2.135      0.928
+          Asian Koel     Blyth's Reed Warbler     1        C_f0_mean      40.146   1451.501   4008.555
+          Asian Koel     Blyth's Reed Warbler     2         C_f0_max      27.512   1670.011   5748.894
+          Asian Koel     Blyth's Reed Warbler     3       B_zcr_mean      22.967      0.145      0.360
+          Asian Koel     Blyth's Reed Warbler     4    A_mfcc04_mean      12.372    -36.410     40.404
+          Asian Koel     Blyth's Reed Warbler     5       C_dom_freq       8.936   1498.828   3988.645
+          Asian Koel       Common Nightingale     1        C_f0_mean      14.390   1451.501   3560.922
+          Asian Koel       Common Nightingale     2         C_f0_max      14.206   1670.011   5998.098
+          Asian Koel       Common Nightingale     3    A_mfcc04_mean      11.919    -36.410     31.722
+          Asian Koel       Common Nightingale     4       B_zcr_mean      10.067      0.145      0.325
+          Asian Koel       Common Nightingale     5     A_band90_low       9.895   1293.750   2230.481
+          Asian Koel             Gray Catbird     1        C_f0_mean      38.828   1451.501   3644.949
+          Asian Koel             Gray Catbird     2         C_f0_max      37.649   1670.011   6615.610
+          Asian Koel             Gray Catbird     3       C_f0_range      28.820    495.962   4786.418
+          Asian Koel             Gray Catbird     4       B_zcr_mean      21.025      0.145      0.330
+          Asian Koel             Gray Catbird     5         C_f0_std      19.814    232.386   1522.709
+          Asian Koel              House Finch     1        C_f0_mean      50.649   1451.501   3601.402
+          Asian Koel              House Finch     2     A_band90_low      38.447   1293.750   2746.680
+          Asian Koel              House Finch     3         C_f0_min      23.647   1174.049   2487.941
+          Asian Koel              House Finch     4       B_zcr_mean      20.483      0.145      0.320
+          Asian Koel              House Finch     5 A_contrast3_mean      10.265     35.029     16.961
+          Asian Koel     Ruby-crowned Kinglet     1         C_f0_max     120.160   1670.011   6443.104
+          Asian Koel     Ruby-crowned Kinglet     2       C_f0_range     100.012    495.962   4240.073
+          Asian Koel     Ruby-crowned Kinglet     3        C_f0_mean      40.181   1451.501   4139.094
+          Asian Koel     Ruby-crowned Kinglet     4         C_f0_std      27.717    232.386   1551.839
+          Asian Koel     Ruby-crowned Kinglet     5       B_zcr_mean      25.456      0.145      0.370
+          Asian Koel White-breasted Wood Wren     1        C_f0_mean       9.796   1451.501   3252.660
+          Asian Koel White-breasted Wood Wren     2    A_mfcc04_mean       8.396    -36.410     28.967
+          Asian Koel White-breasted Wood Wren     3       B_zcr_mean       7.362      0.145      0.299
+          Asian Koel White-breasted Wood Wren     4     A_band90_low       6.995   1293.750   2425.034
+          Asian Koel White-breasted Wood Wren     5         C_f0_min       6.252   1174.049   2304.891
+Blyth's Reed Warbler       Common Nightingale     1    A_dmfcc20_std       2.543      1.418      0.922
+Blyth's Reed Warbler       Common Nightingale     2    A_dmfcc15_std       1.992      1.536      1.052
+Blyth's Reed Warbler       Common Nightingale     3     A_mfcc20_std       1.807      9.390      6.103
+Blyth's Reed Warbler       Common Nightingale     4    A_dmfcc19_std       1.734      1.573      1.063
+Blyth's Reed Warbler       Common Nightingale     5    A_dmfcc16_std       1.608      1.629      1.124
+Blyth's Reed Warbler             Gray Catbird     1   A_ddmfcc12_std       6.616      0.842      1.533
+Blyth's Reed Warbler             Gray Catbird     2   A_ddmfcc11_std       6.104      0.959      1.840
+Blyth's Reed Warbler             Gray Catbird     3   A_ddmfcc10_std       5.469      1.038      2.010
+Blyth's Reed Warbler             Gray Catbird     4   A_ddmfcc08_std       5.168      1.050      1.936
+Blyth's Reed Warbler             Gray Catbird     5   A_ddmfcc09_std       5.104      1.053      2.044
+Blyth's Reed Warbler              House Finch     1 A_contrast5_mean       2.771     31.865     21.073
+Blyth's Reed Warbler              House Finch     2   A_ddmfcc12_std       2.692      0.842      1.426
+Blyth's Reed Warbler              House Finch     3   A_ddmfcc11_std       2.538      0.959      1.704
+Blyth's Reed Warbler              House Finch     4   A_ddmfcc10_std       2.285      1.038      1.860
+Blyth's Reed Warbler              House Finch     5   A_ddmfcc17_std       2.247      0.841      1.314
+Blyth's Reed Warbler     Ruby-crowned Kinglet     1   A_ddmfcc18_std      11.071      0.827      1.674
+Blyth's Reed Warbler     Ruby-crowned Kinglet     2   A_ddmfcc12_std       9.984      0.842      1.765
+Blyth's Reed Warbler     Ruby-crowned Kinglet     3   A_ddmfcc11_std       9.777      0.959      1.996
+Blyth's Reed Warbler     Ruby-crowned Kinglet     4   A_ddmfcc19_std       8.798      0.777      1.405
+Blyth's Reed Warbler     Ruby-crowned Kinglet     5   A_ddmfcc17_std       8.770      0.841      1.700
+Blyth's Reed Warbler White-breasted Wood Wren     1    A_dmfcc02_std       1.985      3.900      1.732
+Blyth's Reed Warbler White-breasted Wood Wren     2   A_ddmfcc02_std       1.570      1.855      0.952
+Blyth's Reed Warbler White-breasted Wood Wren     3    A_dmfcc20_std       1.529      1.418      1.006
+Blyth's Reed Warbler White-breasted Wood Wren     4     A_mfcc02_std       1.489     24.417     12.737
+Blyth's Reed Warbler White-breasted Wood Wren     5    A_dmfcc01_std       1.399      5.414      2.565
+  Common Nightingale             Gray Catbird     1    A_dmfcc19_std       6.571      1.063      1.948
+  Common Nightingale             Gray Catbird     2    A_dmfcc18_std       6.204      1.170      2.359
+  Common Nightingale             Gray Catbird     3   A_ddmfcc18_std       6.007      0.752      1.525
+  Common Nightingale             Gray Catbird     4   A_ddmfcc19_std       5.962      0.679      1.272
+  Common Nightingale             Gray Catbird     5   A_ddmfcc17_std       5.723      0.767      1.547
+  Common Nightingale              House Finch     1   A_ddmfcc19_std       3.210      0.679      1.094
+  Common Nightingale              House Finch     2   A_ddmfcc17_std       3.182      0.767      1.314
+  Common Nightingale              House Finch     3   A_ddmfcc16_std       2.955      0.737      1.185
+  Common Nightingale              House Finch     4    A_mfcc07_mean       2.813     -7.539     16.781
+  Common Nightingale              House Finch     5   A_ddmfcc18_std       2.800      0.752      1.266
+  Common Nightingale     Ruby-crowned Kinglet     1   A_ddmfcc18_std      13.485      0.752      1.674
+  Common Nightingale     Ruby-crowned Kinglet     2   A_ddmfcc19_std      13.351      0.679      1.405
+  Common Nightingale     Ruby-crowned Kinglet     3   A_ddmfcc17_std      11.075      0.767      1.700
+  Common Nightingale     Ruby-crowned Kinglet     4    A_dmfcc19_std       9.581      1.063      2.002
+  Common Nightingale     Ruby-crowned Kinglet     5   A_ddmfcc16_std       9.271      0.737      1.502
+  Common Nightingale White-breasted Wood Wren     1     A_mfcc02_std       3.663     32.655     12.737
+  Common Nightingale White-breasted Wood Wren     2    A_dmfcc02_std       3.147      4.786      1.732
+  Common Nightingale White-breasted Wood Wren     3     A_mfcc01_std       2.473     37.774     17.039
+  Common Nightingale White-breasted Wood Wren     4   A_ddmfcc02_std       2.385      2.290      0.952
+  Common Nightingale White-breasted Wood Wren     5    A_dmfcc03_std       2.081      4.119      1.967
+        Gray Catbird              House Finch     1    A_mfcc06_mean       4.710      4.181    -13.843
+        Gray Catbird              House Finch     2         C_f0_min       4.528   1829.193   2487.941
+        Gray Catbird              House Finch     3     A_mfcc03_std       3.843     37.138     20.560
+        Gray Catbird              House Finch     4 A_contrast3_mean       3.262     21.510     16.961
+        Gray Catbird              House Finch     5   A_centroid_std       3.083   1217.097    683.535
+        Gray Catbird     Ruby-crowned Kinglet     1     A_mfcc02_std       4.071     37.556     20.394
+        Gray Catbird     Ruby-crowned Kinglet     2       B_gap_mean       3.531      0.166      0.083
+        Gray Catbird     Ruby-crowned Kinglet     3         C_f0_min       2.074   1829.193   2203.031
+        Gray Catbird     Ruby-crowned Kinglet     4    A_mfcc08_mean       2.026      5.750     16.470
+        Gray Catbird     Ruby-crowned Kinglet     5       B_syl_rate       1.894      3.267      4.885
+        Gray Catbird White-breasted Wood Wren     1     A_mfcc02_std       8.406     37.556     12.737
+        Gray Catbird White-breasted Wood Wren     2    A_dmfcc01_std       7.419      9.663      2.565
+        Gray Catbird White-breasted Wood Wren     3   A_ddmfcc18_std       7.247      1.525      0.712
+        Gray Catbird White-breasted Wood Wren     4    A_dmfcc02_std       7.071      7.279      1.732
+        Gray Catbird White-breasted Wood Wren     5   A_ddmfcc11_std       6.970      1.840      0.887
+         House Finch     Ruby-crowned Kinglet     1    A_mfcc07_mean       5.492     16.781     -7.411
+         House Finch     Ruby-crowned Kinglet     2 A_contrast5_mean       4.436     21.073     28.748
+         House Finch     Ruby-crowned Kinglet     3         C_f0_std       3.579    894.618   1551.839
+         House Finch     Ruby-crowned Kinglet     4     A_mfcc14_std       3.424      7.223     10.676
+         House Finch     Ruby-crowned Kinglet     5    A_mfcc06_mean       2.740    -13.843      4.269
+         House Finch White-breasted Wood Wren     1   A_ddmfcc17_std       3.651      1.314      0.744
+         House Finch White-breasted Wood Wren     2   A_ddmfcc18_std       3.563      1.266      0.712
+         House Finch White-breasted Wood Wren     3   A_ddmfcc19_std       3.471      1.094      0.670
+         House Finch White-breasted Wood Wren     4       B_syl_rate       3.432      4.243      1.565
+         House Finch White-breasted Wood Wren     5   A_ddmfcc16_std       3.086      1.185      0.733
+Ruby-crowned Kinglet White-breasted Wood Wren     1   A_ddmfcc18_std      16.906      1.674      0.712
+Ruby-crowned Kinglet White-breasted Wood Wren     2   A_ddmfcc19_std      14.346      1.405      0.670
+Ruby-crowned Kinglet White-breasted Wood Wren     3   A_ddmfcc17_std      12.415      1.700      0.744
+Ruby-crowned Kinglet White-breasted Wood Wren     4   A_ddmfcc11_std      10.868      1.996      0.887
+Ruby-crowned Kinglet White-breasted Wood Wren     5   A_ddmfcc12_std      10.084      1.765      0.816
+
+== 7. KHOANG CACH EUCLID TB GIUA CAC LOAI (z-score) ==
+-- Tat ca (115)
+                          American Goldfinch  Asian Koel  Blyth's Reed Warbler  Common Nightingale  Gray Catbird  House Finch  Ruby-crowned Kinglet  White-breasted Wood Wren
+American Goldfinch                      8.02       20.94                 14.22               15.51         10.23        11.13                 10.74                     17.41
+Asian Koel                             20.94       13.85                 18.20               19.72         20.26        18.37                 20.53                     16.93
+Blyth's Reed Warbler                   14.22       18.20                 12.61               15.84         14.24        13.47                 14.32                     15.16
+Common Nightingale                     15.51       19.72                 15.84               13.81         15.40        15.24                 16.89                     15.79
+Gray Catbird                           10.23       20.26                 14.24               15.40          8.20        11.63                 10.00                     17.58
+House Finch                            11.13       18.37                 13.47               15.24         11.63        10.14                 12.10                     15.36
+Ruby-crowned Kinglet                   10.74       20.53                 14.32               16.89         10.00        12.10                  8.67                     17.90
+White-breasted Wood Wren               17.41       16.93                 15.16               15.79         17.58        15.36                 17.90                     13.54
+-- Bo A (96)
+                          American Goldfinch  Asian Koel  Blyth's Reed Warbler  Common Nightingale  Gray Catbird  House Finch  Ruby-crowned Kinglet  White-breasted Wood Wren
+American Goldfinch                      7.50       18.38                 13.40               13.91          9.27        10.28                  9.97                     15.86
+Asian Koel                             18.38       13.11                 16.15               17.25         18.25        16.58                 18.12                     15.09
+Blyth's Reed Warbler                   13.40       16.15                 11.83               14.26         13.44        12.79                 13.52                     13.76
+Common Nightingale                     13.91       17.25                 14.26               11.86         14.13        13.69                 15.51                     13.88
+Gray Catbird                            9.27       18.25                 13.44               14.13          7.68        10.78                  9.32                     16.33
+House Finch                            10.28       16.58                 12.79               13.69         10.78         9.54                 11.27                     14.06
+Ruby-crowned Kinglet                    9.97       18.12                 13.52               15.51          9.32        11.27                  8.03                     16.43
+White-breasted Wood Wren               15.86       15.09                 13.76               13.88         16.33        14.06                 16.43                     11.97
+-- Bo B (11)
+                          American Goldfinch  Asian Koel  Blyth's Reed Warbler  Common Nightingale  Gray Catbird  House Finch  Ruby-crowned Kinglet  White-breasted Wood Wren
+American Goldfinch                      1.87        6.42                  3.20                5.01          2.52         2.54                  2.39                      5.36
+Asian Koel                              6.42        4.06                  5.59                6.86          5.73         5.49                  6.65                      5.76
+Blyth's Reed Warbler                    3.20        5.59                  3.14                5.17          2.96         3.08                  3.41                      5.11
+Common Nightingale                      5.01        6.86                  5.17                5.36          4.64         5.12                  5.20                      5.90
+Gray Catbird                            2.52        5.73                  2.96                4.64          1.70         2.71                  2.53                      4.91
+House Finch                             2.54        5.49                  3.08                5.12          2.71         2.38                  2.99                      5.06
+Ruby-crowned Kinglet                    2.39        6.65                  3.41                5.20          2.53         2.99                  2.36                      5.69
+White-breasted Wood Wren                5.36        5.76                  5.11                5.90          4.91         5.06                  5.69                      5.20
+-- Bo C (8)
+                          American Goldfinch  Asian Koel  Blyth's Reed Warbler  Common Nightingale  Gray Catbird  House Finch  Ruby-crowned Kinglet  White-breasted Wood Wren
+American Goldfinch                      1.82        7.55                  3.28                3.80          3.35         3.18                  3.06                      4.28
+Asian Koel                              7.55        0.85                  6.05                6.14          6.45         5.34                  6.74                      4.66
+Blyth's Reed Warbler                    3.28        6.05                  2.63                3.79          3.40         2.54                  2.95                      3.17
+Common Nightingale                      3.80        6.14                  3.79                3.32          2.92         3.40                  3.30                      3.84
+Gray Catbird                            3.35        6.45                  3.40                2.92          2.06         3.15                  2.40                      3.69
+House Finch                             3.18        5.34                  2.54                3.40          3.15         1.97                  2.96                      2.73
+Ruby-crowned Kinglet                    3.06        6.74                  2.95                3.30          2.40         2.96                  1.97                      3.58
+White-breasted Wood Wren                4.28        4.66                  3.17                3.84          3.69         2.73                  3.58                      2.89
+
+== 8. PCA: phuong sai giai thich 10 thanh phan dau (%) ==
+PC1=36.0  PC2=10.8  PC3=5.5  PC4=5.1  PC5=4.5  PC6=2.8  PC7=2.1  PC8=1.9  PC9=1.8  PC10=1.8
+Tong 2 PC dau: 46.8%  | tong 10 PC dau: 72.3%
+
+== 9. FILE DAI DIEN (medoid) ==
+American Goldfinch: American Goldfinch - Chim sẻ thông vàng châu Mỹ 060.wav
+Asian Koel: Asian Koel - Chim tu hú châu Á 042.wav
+Blyth's Reed Warbler: Blyth's Reed Warbler - Chim chích sậy Blyth 016.wav
+Common Nightingale: Common Nightingale - Chim dạ oanh 018.wav
+Gray Catbird: Gray Catbird - Chim mèo xám 056.wav
+House Finch: House Finch - Chim sẻ mặt đỏ 001.wav
+Ruby-crowned Kinglet: Ruby-crowned Kinglet - Chim hồng tước đầu đỏ 023.wav
+White-breasted Wood Wren: White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 019.wav
