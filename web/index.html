@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tiếng Chim – Hệ CSDL lưu trữ và tìm kiếm tiếng chim</title>
+<!-- Phông chữ có dấu tiếng Việt. Nếu không có mạng, trình duyệt tự dùng Segoe UI -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/web/style.css">
+</head>
+<body>
+
+<!-- ========== THANH ĐIỀU HƯỚNG (nổi ở trên cùng) ========== -->
+<header class="nav">
+  <a class="nav-logo" href="#dau-trang"><span class="logo-dot"></span>Tiếng Chim</a>
+  <nav>
+    <a href="#du-lieu">Dữ liệu</a>
+    <a href="#demo">Demo</a>
+    <a href="#cach-hoat-dong">Cách hoạt động</a>
+  </nav>
+  <span class="nav-badge"><span data-so="so_file">…</span> file</span>
+</header>
+
+<!-- ========== PHẦN MỞ ĐẦU ========== -->
+<section class="hero" id="dau-trang">
+  <p class="eyebrow">♪ BTL Hệ CSDL đa phương tiện · Lớp 04 · Nhóm 03</p>
+  <h1>Nghe một tiếng chim.<br>Tìm ra 5 tiếng giống nhất.</h1>
+  <p class="lead">Hệ cơ sở dữ liệu lưu <span data-so="so_file">…</span> đoạn tiếng hót của
+    <span data-so="so_loai">…</span> loài chim. Đưa vào một file âm thanh mới, hệ thống trích
+    <span data-so="so_dac_trung">…</span> đặc trưng và trả về 5 file giống nhất, xếp giảm dần theo độ tương đồng.</p>
+  <div class="hero-nut">
+    <a class="nut nut-dam" href="#demo">Thử tìm kiếm →</a>
+    <a class="nut nut-nhat" href="#cach-hoat-dong">Xem cách hoạt động</a>
+  </div>
+</section>
+
+<!-- ========== BỘ DỮ LIỆU: BĂNG CHỮ CUỘN CÁC LOÀI ========== -->
+<section class="khoi" id="du-lieu">
+  <p class="eyebrow">◉ Bộ dữ liệu</p>
+  <h2><span data-so="so_loai">…</span> loài chim. <span data-so="so_file">…</span> đoạn tiếng hót.</h2>
+  <p class="phu">Mỗi file là một đoạn WAV mono, 22 050 Hz. Bấm mũi tên hoặc dùng phím ← → để xem từng loài.</p>
+
+  <div class="trong">
+    <button class="trong-mui trai" id="loai-truoc" aria-label="Loài trước">▶</button>
+    <div class="trong-ds" id="trong-ds"></div>
+    <button class="trong-mui phai" id="loai-sau" aria-label="Loài sau">◀</button>
+  </div>
+  <div class="trong-chan">
+    <span class="trong-dem"><b id="loai-so">1</b> / <span data-so="so_loai">…</span></span>
+    <span class="trong-mota" id="loai-mota"></span>
+  </div>
+</section>
+
+<!-- ========== DEMO: CHẠY TÌM KIẾM THẬT ========== -->
+<section class="khoi demo" id="demo">
+  <div class="demo-trai">
+    <p class="eyebrow">▶ Demo trực tiếp</p>
+    <h2 class="trai">Đưa vào một file.<br>Xem từng bước.</h2>
+
+    <!-- Chọn đầu vào -->
+    <label class="tha-file" id="tha-file">
+      <input type="file" id="o-file" accept=".wav,audio/wav">
+      <span class="tha-tieu">Kéo thả file .wav vào đây</span>
+      <span class="tha-phu" id="tha-ten">hoặc bấm để chọn file</span>
+    </label>
+    <p class="hoac">hoặc chọn file mẫu</p>
+    <select id="chon-mau"><option value="">— Chọn file mẫu —</option></select>
+    <button class="nut nut-dam rong" id="nut-tim" disabled>Tìm kiếm</button>
+    <p class="trang-thai" id="trang-thai"></p>
+
+    <!-- Danh sách 4 bước (bấm để xem kết quả trung gian) -->
+    <ol class="buoc-ds khoa" id="buoc-ds">
+      <li data-buoc="0"><b>Đầu vào</b><span>File truy vấn, độ dài, spectrogram.</span></li>
+      <li data-buoc="1"><b>Trích đặc trưng & z-score</b><span>115 giá trị gốc x và giá trị đã chuẩn hóa z.</span></li>
+      <li data-buoc="2"><b>Chọn cụm gần nhất</b><span>Khoảng cách tới các tâm cụm, cụm nào được chọn.</span></li>
+      <li data-buoc="3"><b>5 kết quả & đối chiếu</b><span>Xếp theo độ tương đồng, so với vét cạn.</span></li>
+    </ol>
+  </div>
+
+  <div class="demo-phai">
+    <div class="khung" id="khung">
+      <div class="khung-trong" id="khung-noi-dung">
+        <div class="cho">
+          <p class="cho-to">Chưa có truy vấn</p>
+          <p>Chọn một file ở bên trái rồi bấm <b>Tìm kiếm</b>.</p>
+        </div>
+      </div>
+    </div>
+    <span class="buoc-the" id="buoc-the">Bước 0 / 3</span>
+  </div>
+</section>
+
+<!-- ========== KẾT QUẢ 5 FILE (hiện sau khi tìm) ========== -->
+<section class="khoi ket-qua an" id="ket-qua">
+  <p class="eyebrow">★ Kết quả</p>
+  <h2>5 file giống nhất</h2>
+  <p class="phu" id="kq-phu"></p>
+  <div class="kq-ds" id="kq-ds"></div>
+</section>
+
+<!-- ========== CÁCH HOẠT ĐỘNG: 4 THẺ ========== -->
+<section class="khoi" id="cach-hoat-dong">
+  <p class="eyebrow">⟡ Cách hoạt động</p>
+  <h2>Từ một file âm thanh đến 5 kết quả.</h2>
+  <p class="phu">Bốn bước dưới đây là đúng các khối trong sơ đồ khối của báo cáo phần 4.</p>
+
+  <div class="the-ds">
+    <article class="the">
+      <div class="the-chu">
+        <p class="the-nhan">Bước 1</p>
+        <h3>Trích <span data-so="so_dac_trung">…</span> đặc trưng</h3>
+        <p>Mỗi file được biến thành một dãy số. Bộ A (<span data-so="bo_A">…</span> số) mô tả âm sắc (MFCC và hình dạng phổ),
+           bộ B (<span data-so="bo_B">…</span> số) mô tả nhịp và âm tiết, bộ C (<span data-so="bo_C">…</span> số) mô tả cao độ f0.</p>
+        <code class="the-ma">extract_features.py → extract()</code>
+      </div>
+      <div class="the-hinh">
+        <div class="mini">
+          <div class="mini-dau"><span>vector x</span><span>115 số</span></div>
+          <div class="chip-ds" id="chip-ds"></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="the dao">
+      <div class="the-chu">
+        <p class="the-nhan">Bước 2</p>
+        <h3>Chuẩn hóa z-score</h3>
+        <p>Các đặc trưng có đơn vị khác nhau (Hz, giây, số âm tiết…). Chuẩn hóa đưa tất cả về cùng thang đo:
+           lấy giá trị trừ trung bình rồi chia độ lệch chuẩn. μ và σ lấy từ bảng <code>tham_so_chuan_hoa</code>.</p>
+        <code class="the-ma">z = (x − μ) / σ</code>
+      </div>
+      <div class="the-hinh">
+        <div class="mini cong-thuc">
+          <p class="ct">z = <span class="phan-so"><span>x − μ</span><span>σ</span></span></p>
+          <ul>
+            <li><b>x</b> giá trị gốc của đặc trưng</li>
+            <li><b>μ</b> trung bình của đặc trưng đó trên CSDL</li>
+            <li><b>σ</b> độ lệch chuẩn trên CSDL</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <article class="the">
+      <div class="the-chu">
+        <p class="the-nhan">Bước 3</p>
+        <h3>Chọn <span data-so="nprobe">…</span> cụm gần nhất trong <span data-so="K">…</span> cụm</h3>
+        <p>Các file trong CSDL đã được K-means chia sẵn thành <span data-so="K">…</span> cụm. Khi tìm, hệ thống đo
+           khoảng cách tới tâm các cụm, giữ <span data-so="nprobe">…</span> cụm gần nhất và chỉ so sánh với file trong đó.</p>
+        <code class="the-ma">tim_kiem.py → tim_kiem_kmeans()</code>
+      </div>
+      <div class="the-hinh">
+        <div class="mini">
+          <div class="mini-dau"><span>Số file trong từng cụm (bảng cum)</span><span><span data-so="K">…</span> cụm</span></div>
+          <div class="luoi-cum" id="luoi-cum"></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="the dao">
+      <div class="the-chu">
+        <p class="the-nhan">Bước 4</p>
+        <h3>Xếp hạng, lấy 5 file</h3>
+        <p>Với mỗi file ứng viên, tính khoảng cách Euclid d giữa hai vector z, rồi đổi sang độ tương đồng s.
+           d càng nhỏ thì s càng gần 1. Sắp xếp giảm dần theo s và lấy 5 file đầu.</p>
+        <code class="the-ma">s = 1 / (1 + d)</code>
+      </div>
+      <div class="the-hinh">
+        <div class="mini cong-thuc">
+          <p class="ct">d = √ Σ (z<sub>q</sub> − z<sub>i</sub>)²</p>
+          <p class="ct nho">s = <span class="phan-so"><span>1</span><span>1 + d</span></span></p>
+          <ul>
+            <li><b>z<sub>q</sub></b> vector z của file truy vấn</li>
+            <li><b>z<sub>i</sub></b> vector z của một file trong CSDL</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ========== CÂU KẾT LỚN ========== -->
+<section class="ket">
+  <p class="ket-1">Nghe tiếng hót,</p>
+  <p class="ket-2">tìm ra loài chim.</p>
+  <div class="ket-sang"></div>
+</section>
+
+<!-- ========== CHÂN TRANG TỐI ========== -->
+<footer class="chan">
+  <div class="chan-luoi">
+    <div>
+      <p class="chan-logo"><span class="logo-dot"></span>Tiếng Chim</p>
+      <p class="chan-mo">Xây dựng hệ CSDL lưu trữ và tìm kiếm tiếng chim.<br>Bài tập lớn môn Hệ cơ sở dữ liệu đa phương tiện.</p>
+    </div>
+    <div><p class="chan-tieu">Hệ thống</p>
+      <a href="#du-lieu">Dữ liệu</a><a href="#demo">Demo</a><a href="#cach-hoat-dong">Cách hoạt động</a></div>
+    <div><p class="chan-tieu">Mã nguồn</p>
+      <span>tao_csdl.py</span><span>tim_kiem.py</span><span>danh_gia.py</span><span>web_demo.py</span></div>
+    <div><p class="chan-tieu">Nhóm</p>
+      <span>Lớp 04 · Nhóm 03</span><span>PTIT</span></div>
+  </div>
+  <div class="chan-chu">Tiếng Chim</div>
+</footer>
+
+<script src="/web/app.js"></script>
+</body>
+</html>
