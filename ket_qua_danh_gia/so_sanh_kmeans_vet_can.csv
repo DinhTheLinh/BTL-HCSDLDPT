@@ -1,0 +1,11 @@
+﻿chi_so,vet_can,kmeans_K16_nprobe4
+Precision@5 (TB 528 file),0.8769,0.8773
+Top-1 (TB 528 file),0.9280,0.9261
+Số file 5/5 đúng loài,386.0000,388.0000
+Số file 0/5 đúng loài,9.0000,10.0000
+Trùng top 5 với vét cạn (%),100.0000,98.6742
+Trùng top 1 với vét cạn (%),100.0000,99.6212
+Số file được so sánh TB,527.0000,152.5265
+Số phép tính khoảng cách TB,527.0000,168.5265
+"Thời gian 1 truy vấn (micro giây, trung vị 20 lần)",585.6060,273.5652
+"Thời gian phân cụm (ms, làm 1 lần)",0.0000,228.1295

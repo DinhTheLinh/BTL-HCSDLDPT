@@ -1,7 +1,35 @@
 TÓM TẮT ĐÁNH GIÁ (danh_gia.py)
-Số file trong CSDL: 528 | số kết quả trả về: 5
+Số file trong CSDL: 528 | số kết quả trả về: 5 | K-means K = 16, nprobe = 4
+Số file mỗi cụm: [58, 35, 38, 52, 18, 19, 28, 14, 30, 12, 31, 32, 52, 39, 15, 55] (nhỏ nhất 12, lớn nhất 58)
+Phân cụm lại ra đúng cụm đã lưu trong CSDL: Có
 
-== (a) LOÀI ĐÃ CÓ - leave-one-out (loo_theo_loai.csv) ==
+== So sánh K-means với vét cạn (so_sanh_kmeans_vet_can.csv) ==
+                                            chi_so  vet_can  kmeans_K16_nprobe4
+                         Precision@5 (TB 528 file)   0.8769              0.8773
+                               Top-1 (TB 528 file)   0.9280              0.9261
+                             Số file 5/5 đúng loài 386.0000            388.0000
+                             Số file 0/5 đúng loài   9.0000             10.0000
+                       Trùng top 5 với vét cạn (%) 100.0000             98.6742
+                       Trùng top 1 với vét cạn (%) 100.0000             99.6212
+                           Số file được so sánh TB 527.0000            152.5265
+                       Số phép tính khoảng cách TB 527.0000            168.5265
+Thời gian 1 truy vấn (micro giây, trung vị 20 lần) 585.6060            273.5652
+                Thời gian phân cụm (ms, làm 1 lần)   0.0000            228.1295
+
+== (a) LOÀI ĐÃ CÓ - K-means - leave-one-out (loo_theo_loai.csv) ==
+                               so_file  precision_at_5_TB  top1_ti_le_dung  so_file_5_5_cung_loai  so_file_0_5_cung_loai  muc_ngau_nhien
+American Goldfinch                66.0             0.9545           1.0000                   58.0                   0.00          0.1233
+Asian Koel                        49.0             0.9673           0.9592                   45.0                   0.00          0.0911
+Blyth's Reed Warbler              66.0             0.7545           0.8788                   31.0                   1.00          0.1233
+Common Nightingale                48.0             0.7458           0.8750                   24.0                   3.00          0.0892
+Gray Catbird                      80.0             0.9900           1.0000                   76.0                   0.00          0.1499
+House Finch                       57.0             0.9123           1.0000                   45.0                   0.00          0.1063
+Ruby-crowned Kinglet              93.0             0.9634           0.9785                   88.0                   2.00          0.1746
+White-breasted Wood Wren          69.0             0.6725           0.6957                   21.0                   4.00          0.1290
+TẤT CẢ (TB trên từng file)       528.0             0.8773           0.9261                  388.0                  10.00          0.1292
+TB 8 loài (mỗi loài như nhau)     66.0             0.8701           0.9234                   48.5                   1.25          0.1233
+
+== (a) LOÀI ĐÃ CÓ - vét cạn (loo_theo_loai_vet_can.csv) ==
                                so_file  precision_at_5_TB  top1_ti_le_dung  so_file_5_5_cung_loai  so_file_0_5_cung_loai  muc_ngau_nhien
 American Goldfinch                66.0             0.9545           1.0000                  58.00                  0.000          0.1233
 Asian Koel                        49.0             0.9673           0.9592                  45.00                  0.000          0.0911
@@ -14,32 +42,109 @@ White-breasted Wood Wren          69.0             0.6754           0.7101      
 TẤT CẢ (TB trên từng file)       528.0             0.8769           0.9280                 386.00                  9.000          0.1292
 TB 8 loài (mỗi loài như nhau)     66.0             0.8695           0.9252                  48.25                  1.125          0.1233
 
-== Ma trận nhầm lẫn: % loài trong 5 kết quả (hàng = loài truy vấn) ==
+== Ma trận nhầm lẫn K-means: % loài trong 5 kết quả (hàng = loài truy vấn) ==
                           American Goldfinch  Asian Koel  Blyth's Reed Warbler  Common Nightingale  Gray Catbird  House Finch  Ruby-crowned Kinglet  White-breasted Wood Wren
 American Goldfinch                      95.5         0.0                   0.0                 1.2           0.9          2.4                   0.0                       0.0
 Asian Koel                               0.0        96.7                   0.0                 0.0           0.0          0.0                   0.0                       3.3
-Blyth's Reed Warbler                     2.1         0.0                  75.5                 1.5           6.4          7.6                   1.8                       5.2
-Common Nightingale                       1.2         1.7                   4.2                74.2          11.2          0.8                   0.8                       5.8
+Blyth's Reed Warbler                     1.8         0.0                  75.5                 1.8           5.8          7.3                   2.7                       5.2
+Common Nightingale                       0.8         1.7                   4.6                74.6          11.7          0.8                   0.8                       5.0
 Gray Catbird                             0.0         0.0                   0.0                 0.2          99.0          0.5                   0.2                       0.0
-House Finch                              4.9         0.0                   0.4                 0.4           1.4         90.9                   0.0                       2.1
+House Finch                              4.9         0.0                   0.4                 0.4           1.4         91.2                   0.0                       1.8
 Ruby-crowned Kinglet                     0.4         0.0                   0.0                 0.0           2.2          1.1                  96.3                       0.0
-White-breasted Wood Wren                 0.6         1.7                  11.9                 5.2           2.9          9.9                   0.3                      67.5
+White-breasted Wood Wren                 0.6         1.4                  12.8                 4.9           2.6         10.1                   0.3                      67.2
+
+== Thành phần loài trong từng cụm (thanh_phan_cum.csv) ==
+loai    so_file  American Goldfinch  Asian Koel  Blyth's Reed Warbler  Common Nightingale  Gray Catbird  House Finch  Ruby-crowned Kinglet  White-breasted Wood Wren
+ma_cum                                                                                                                                                              
+0            58                  56           0                     0                   0             0            2                     0                         0
+1            35                   0           1                     2                   2             0            3                     0                        27
+2            38                   3           0                     0                   1            23            1                    10                         0
+3            52                   0           0                    47                   1             0            0                     0                         4
+4            18                   1           0                     0                   0             0            0                    17                         0
+5            19                   0          19                     0                   0             0            0                     0                         0
+6            28                   3           0                     3                  10             1            2                     0                         9
+7            14                   0          14                     0                   0             0            0                     0                         0
+8            30                   0           0                     1                   0             1           27                     1                         0
+9            12                   0           0                     0                   0             0            0                    12                         0
+10           31                   0           0                     0                  30             0            0                     0                         1
+11           32                   0           0                     2                   3             0            0                     0                        27
+12           52                   1           0                     0                   0             0            0                    51                         0
+13           39                   2           0                    11                   1             2           21                     1                         1
+14           15                   0          15                     0                   0             0            0                     0                         0
+15           55                   0           0                     0                   0            53            1                     1                         0
 
 == (b) LOÀI CHƯA CÓ (loai_chua_co.csv) ==
-                                        file_truy_van loai_xuat_hien_nhieu_nhat  so_lan  khoang_cach_top1  khoang_cach_top5
-        Bewick's Wren - Chim tiêu liêu Bewick 001.wav      Blyth's Reed Warbler       3             9.126             9.627
-        Bewick's Wren - Chim tiêu liêu Bewick 002.wav              Gray Catbird       3             9.857            10.553
-        Bewick's Wren - Chim tiêu liêu Bewick 003.wav              Gray Catbird       3             8.051             8.482
-        Bewick's Wren - Chim tiêu liêu Bewick 004.wav        American Goldfinch       5             7.018             8.863
-        Bewick's Wren - Chim tiêu liêu Bewick 005.wav        American Goldfinch       3            12.377            13.045
-Blue gray Gnatcatcher- Chim bắt ruồi xám xanh 001.wav              Gray Catbird       3             8.162             8.538
-Blue gray Gnatcatcher- Chim bắt ruồi xám xanh 002.wav        American Goldfinch       3             9.810            10.427
-Blue gray Gnatcatcher- Chim bắt ruồi xám xanh 003.wav              Gray Catbird       2             9.101             9.924
-Blue gray Gnatcatcher- Chim bắt ruồi xám xanh 004.wav              Gray Catbird       3             9.664            10.530
-Blue gray Gnatcatcher- Chim bắt ruồi xám xanh 005.wav        American Goldfinch       4             7.832             9.012
+                                        file_truy_van cum_duoc_chon  so_file_so_sanh loai_xuat_hien_nhieu_nhat  so_lan  khoang_cach_top1  khoang_cach_top5  trung_top5_voi_vet_can
+        Bewick's Wren - Chim tiêu liêu Bewick 001.wav      3 0 2 12              200      Blyth's Reed Warbler       3             9.126             9.627                       5
+        Bewick's Wren - Chim tiêu liêu Bewick 002.wav     10 2 3 13              160              Gray Catbird       3             9.857            10.553                       5
+        Bewick's Wren - Chim tiêu liêu Bewick 003.wav     6 10 2 13              136              Gray Catbird       3             8.051             8.482                       5
+        Bewick's Wren - Chim tiêu liêu Bewick 004.wav      13 0 6 2              163        American Goldfinch       5             7.018             8.863                       5
+        Bewick's Wren - Chim tiêu liêu Bewick 005.wav     6 13 10 2              136        American Goldfinch       3            12.377            13.045                       5
+Blue gray Gnatcatcher- Chim bắt ruồi xám xanh 001.wav     2 0 12 15              203              Gray Catbird       3             8.162             8.538                       5
+Blue gray Gnatcatcher- Chim bắt ruồi xám xanh 002.wav      6 13 2 1              140        American Goldfinch       3             9.810            10.427                       5
+Blue gray Gnatcatcher- Chim bắt ruồi xám xanh 003.wav     6 13 2 10              136              Gray Catbird       2             9.101             9.924                       5
+Blue gray Gnatcatcher- Chim bắt ruồi xám xanh 004.wav      6 13 2 1              140              Gray Catbird       3             9.664            10.530                       5
+Blue gray Gnatcatcher- Chim bắt ruồi xám xanh 005.wav      6 13 2 0              163        American Goldfinch       4             7.832             9.012                       5
 
 == So sánh khoảng cách tới kết quả số 1 ==
                        nhom_truy_van  so_file  d_top1_trung_vi  d_top1_TB  d_top1_min  d_top1_max
 Loài đã có (528 file, leave-one-out)      528            5.373      6.223       1.800      18.661
             Loài chưa có (query_wav)       10            9.113      9.100       7.018      12.377
 Tỉ lệ file loài đã có có d_top1 nhỏ hơn d_top1 nhỏ nhất của loài chưa có: 63.4%
+
+== (c) Chọn K và nprobe (chon_K_nprobe.csv) - dòng K đã chọn ==
+ K  nprobe  cum_nho_nhat  cum_lon_nhat  precision_at_5   top1  trung_top5_pt  trung_top1_pt  so_phep_tinh_TB  so_truy_van_phai_mo_them_cum
+16       4            12            58          0.8773 0.9261        98.6742        99.6212         168.5265                             0
+
+== (c) Với mỗi K: nprobe nhỏ nhất để trùng top 5 >= 98% (nprobe_nho_nhat_dat_98.csv) ==
+ K  nprobe  cum_nho_nhat  cum_lon_nhat  precision_at_5   top1  trung_top5_pt  trung_top1_pt  so_phep_tinh_TB  so_truy_van_phai_mo_them_cum
+ 2       2           231           297          0.8769 0.9280       100.0000       100.0000         529.0000                             0
+ 3       2            54           271          0.8769 0.9280       100.0000       100.0000         419.9527                             0
+ 4       2            44           257          0.8769 0.9280        99.7727       100.0000         323.1875                             0
+ 5       3            42           251          0.8765 0.9280        99.8106       100.0000         339.5341                             0
+ 6       3            42           145          0.8769 0.9280        99.5076        99.6212         286.3011                             0
+ 7       3            45           106          0.8769 0.9280        99.4318        99.8106         247.4110                             0
+ 8       3            42            86          0.8754 0.9280        98.6742        99.2424         211.7670                             0
+ 9       3            33            87          0.8750 0.9242        98.0303        98.4848         193.3655                             0
+10       3            26            86          0.8777 0.9242        98.1439        98.6742         184.2159                             0
+11       4            24            67          0.8769 0.9261        99.4697        99.8106         223.7008                             0
+12       3            21            64          0.8784 0.9261        98.2197        98.8636         157.0152                             0
+13       4            20            64          0.8769 0.9299        98.7121        98.8636         192.4129                             0
+14       4            12            67          0.8784 0.9242        98.9394        99.2424         190.9053                             0
+15       4             7            61          0.8777 0.9299        99.0909        99.4318         173.0833                             0
+16       4            12            58          0.8773 0.9261        98.6742        99.6212         168.5265                             0
+17       4            12            59          0.8780 0.9280        98.3333        99.2424         158.9811                             0
+18       4            10            57          0.8792 0.9299        98.6742        99.4318         152.5095                             0
+19       4             1            59          0.8788 0.9299        98.1061        98.6742         153.0436                             0
+20       4             3            58          0.8784 0.9280        98.1061        99.0530         151.5417                             0
+21       5             1            57          0.8773 0.9280        98.9394        99.8106         188.8845                             0
+22       4             4            49          0.8777 0.9280        98.3333        99.4318         139.4830                             0
+23       5             2            61          0.8773 0.9280        98.7121        99.0530         175.8295                             0
+24       5             2            54          0.8769 0.9261        98.4091        99.0530         165.8466                             0
+25       5             1            55          0.8777 0.9299        99.1667        99.4318         167.3201                             0
+
+== (c) 15 cấu hình có trùng top 5 >= 98% ít phép tính nhất ==
+ K  nprobe  cum_nho_nhat  cum_lon_nhat  precision_at_5   top1  trung_top5_pt  trung_top1_pt  so_phep_tinh_TB  so_truy_van_phai_mo_them_cum
+22       4             4            49          0.8777 0.9280        98.3333        99.4318         139.4830                             0
+20       4             3            58          0.8784 0.9280        98.1061        99.0530         151.5417                             0
+18       4            10            57          0.8792 0.9299        98.6742        99.4318         152.5095                             0
+19       4             1            59          0.8788 0.9299        98.1061        98.6742         153.0436                             0
+12       3            21            64          0.8784 0.9261        98.2197        98.8636         157.0152                             0
+17       4            12            59          0.8780 0.9280        98.3333        99.2424         158.9811                             0
+24       5             2            54          0.8769 0.9261        98.4091        99.0530         165.8466                             0
+25       5             1            55          0.8777 0.9299        99.1667        99.4318         167.3201                             0
+16       4            12            58          0.8773 0.9261        98.6742        99.6212         168.5265                             0
+22       5             4            49          0.8765 0.9299        99.2045        99.8106         169.8258                             0
+15       4             7            61          0.8777 0.9299        99.0909        99.4318         173.0833                             0
+23       5             2            61          0.8773 0.9280        98.7121        99.0530         175.8295                             0
+20       5             3            58          0.8773 0.9299        99.0530        99.4318         183.4356                             0
+10       3            26            86          0.8777 0.9242        98.1439        98.6742         184.2159                             0
+18       5            10            57          0.8765 0.9261        99.5455        99.8106         186.1629                             0
+
+== (c) Độ ổn định theo random_state, K = 16, nprobe = 4 (on_dinh_random_state.csv) ==
+ random_state  precision_at_5   top1  trung_top5_pt  trung_top1_pt  so_phep_tinh_TB
+            0          0.8773 0.9261        98.6742        99.6212         168.5265
+            1          0.8758 0.9280        98.9015        99.2424         175.1837
+            2          0.8742 0.9261        98.9773        99.4318         172.2273
+            3          0.8788 0.9318        98.1818        99.0530         181.2367
+            4          0.8758 0.9299        98.4848        98.8636         171.0152

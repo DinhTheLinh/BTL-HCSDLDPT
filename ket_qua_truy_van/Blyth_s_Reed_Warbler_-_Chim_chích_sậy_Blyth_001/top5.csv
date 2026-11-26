@@ -1,6 +1,6 @@
-﻿hang,file_id,ten_file,duong_dan,loai,khoang_cach,do_tuong_dong
-1,180,Blyth's Reed Warbler - Chim chích sậy Blyth 065.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 065.wav,Blyth's Reed Warbler,7.55563,0.116882
-2,176,Blyth's Reed Warbler - Chim chích sậy Blyth 061.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 061.wav,Blyth's Reed Warbler,9.54007,0.0948761
-3,168,Blyth's Reed Warbler - Chim chích sậy Blyth 053.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 053.wav,Blyth's Reed Warbler,9.92299,0.09155
-4,487,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 028.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 028.wav,White-breasted Wood Wren,10.0809,0.0902452
-5,118,Blyth's Reed Warbler - Chim chích sậy Blyth 003.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 003.wav,Blyth's Reed Warbler,10.5145,0.0868471
+﻿hang,file_id,ten_file,duong_dan,loai,ma_cum,khoang_cach,do_tuong_dong
+1,180,Blyth's Reed Warbler - Chim chích sậy Blyth 065.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 065.wav,Blyth's Reed Warbler,13,7.55563,0.116882
+2,176,Blyth's Reed Warbler - Chim chích sậy Blyth 061.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 061.wav,Blyth's Reed Warbler,6,9.54007,0.0948761
+3,168,Blyth's Reed Warbler - Chim chích sậy Blyth 053.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 053.wav,Blyth's Reed Warbler,13,9.92299,0.09155
+4,487,White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 028.wav,dataset_wav/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng/White-breasted Wood Wren - Chim hồng tước rừng ngực trắng 028.wav,White-breasted Wood Wren,1,10.0809,0.0902452
+5,118,Blyth's Reed Warbler - Chim chích sậy Blyth 003.wav,dataset_wav/Blyth's Reed Warbler - Chim chích sậy Blyth/Blyth's Reed Warbler - Chim chích sậy Blyth 003.wav,Blyth's Reed Warbler,13,10.5145,0.0868471
